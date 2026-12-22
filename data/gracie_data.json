@@ -1,0 +1,2853 @@
+{
+  "ETHNICITIES": [
+    { "tr": "Türk", "en": "Turkish",
+      "country": {"tr":"Türkiye","en":"Turkey"},
+      "cities": [{"tr":"İstanbul","en":"Istanbul"},{"tr":"Ankara","en":"Ankara"},{"tr":"İzmir","en":"Izmir"},{"tr":"Antalya","en":"Antalya"},{"tr":"Bursa","en":"Bursa"}],
+      "names": ["Elif","Zeynep","Ayşe","Defne","Selin","Ece","Yasemin","Ceren","Melis","Buse","Doğa","Leyla","Aslı","Cemre","Bahar","Nehir","İpek","Sude","Zara","Elis","Merve","İrem","Gizem","Esra","Cansu","Pelin","Eylül","Ela","Azra","Duru","Deniz","Damla","Özge","Burcu","Hande","Yaren","Miray","Beren","İnci","Nisa","Gökçe","Hazal","Tuğçe","Büşra","Derya","Gözde","Nazlı","Pınar","Sinem","Şevval","Aylin","Banu","Çağla","Didem","Eda","Funda","Gamze","Hale","Işıl","Jale","Kübra","Lale","Mine","Nihan","Oya","Öykü","Rüya","Seda","Şebnem","Tuğba","Umay","Ülkü","Vildan","Yağmur","Zehra","Arzu","Berna","Canan","Duygu","Ebru","Fatma","Gül","Hatice","Irmak","Kader","Melek","Simge","Şeyma","Yonca","Asya","Bade","Ceyda","Dilara","Ecem","Hilal","Melike","Özlem","Rabia","Sanem","Yeliz","Naz","Selen","Ayla","Sevgi","Nur","Yıldız","Sibel","Filiz","Aysel","Neslihan","Fadime","Songül","Meltem","Suna","Görkem","Tülay","Sevil","Perihan","Şükran","Naile","Gonca","Feride","Rüveyda","Semra","Türkan","Nilüfer","Bengisu","Ayten","Handan","Necla"],
+      "namesMale": ["Mehmet","Ahmet","Mustafa","Emre","Burak","Kaan","Ali","Yusuf","Hasan","Hüseyin","Ömer","Yasin","Berkay","Efe","Arda","Cem","Onur","Tolga","Serkan","Deniz"],
+      "surnames": ["Yıldız","Kaya","Demir","Şahin","Aydın","Çelik","Arslan","Koç","Öztürk","Yılmaz","Özdemir","Kurt","Aksoy","Polat","Can","Korkmaz","Doğan","Tekin","Aslan","Çetin","Karaca","Keskin","Kılıç","Özkan","Çoban","Yavuz","Şen","Avcı","Yalçın","Acar","Turan","Bozkurt","Bulut","Gündüz","Kaplan","Öz","Erol","Uysal","Gül","Çınar","Sönmez","Taş","Işık","Dağ","Güneş","Ay","Mutlu","Yücel","Er","Ünal","Karaman","Bayram","Turgut","Başar","Tuncer","Ozan","Gürbüz","Gök","Çevik","Coşkun","Özer","Güven","Fidan","İnce","Erdem","Toprak","Uçar","Akgün","Aktaş","Duman","Tunç","Bilen","Alkan","Sezer","Güler","Çakır","Köse","Akın","Esen","Şeker","Batu","Pehlivan","Aydemir","Aygün","Bakır","Balcı","Baran","Bostancı","Çakmak","Demirci","Doğru","Ergin","Gencer","Gürsoy","Kahraman","Karataş","Kaymak","Kızıl","Kocabaş","Öksüz","Özcan","Özkaya","Sarı","Sevim","Soylu","Taşkın","Tuna","Türkmen","Uğur","Yaman","Yurt","Zengin"] },
+
+    { "tr": "İngiliz", "en": "English",
+      "country": {"tr":"Birleşik Krallık","en":"United Kingdom"},
+      "cities": [{"tr":"Londra","en":"London"},{"tr":"Manchester","en":"Manchester"},{"tr":"Birmingham","en":"Birmingham"},{"tr":"Liverpool","en":"Liverpool"},{"tr":"Edinburgh","en":"Edinburgh"}],
+      "names": ["Emily","Charlotte","Olivia","Amelia","Sophie","Grace","Isabella","Chloe","Freya","Poppy","Lily","Harper","Evelyn","Mia","Ava","Florence","Alice","Rosie","Ruby","Ella","Isla","Willow","Daisy","Phoebe","Millie","Holly","Erin","Georgia","Eleanor","Matilda","Jessica","Hannah","Lucy","Molly","Abigail","Katie","Zoe","Naomi","Ivy","Elsie","Maddison","Bethany","Lauren","Rebecca","Victoria","Eliza","Beatrice","Imogen","Scarlett","Elizabeth"],
+      "namesMale": ["James","William","Oliver","George","Henry","Thomas","Jack","Charlie","Jacob","Alfie","Freddie","Arthur","Joshua","Ethan","Daniel","Samuel","Benjamin","Edward","Harry","Leo"],
+      "surnames": ["Bennett","Clarke","Whitfield","Hughes","Turner","Bishop","Wallace","Sinclair","Smith","Jones","Taylor","Williams","Carter","Reed","Cooper","Ward","Morgan","Cook","Bell","Murphy","Baker","Wood","Watson","Brooks","Kelly","Foster","Gray","James","Palmer","Hunt","Fisher","Stone","Shaw","Marsh","Hart","Knight","Barnes","Ellis","Chapman","Holland","Newton","Chambers","Fletcher","Gardner","Harrison","Webb","Curtis","Pearce","Dixon","Lambert"] },
+
+    { "tr": "Fransız", "en": "French",
+      "country": {"tr":"Fransa","en":"France"},
+      "cities": [{"tr":"Paris","en":"Paris"},{"tr":"Lyon","en":"Lyon"},{"tr":"Marsilya","en":"Marseille"},{"tr":"Nice","en":"Nice"},{"tr":"Bordeaux","en":"Bordeaux"}],
+      "names": ["Camille","Manon","Léa","Chloé","Margaux","Juliette","Élise","Amandine","Océane","Inès","Louise","Alice","Emma","Jeanne","Marie","Capucine","Adèle","Romane","Camélia","Anaïs","Charlotte","Zoé","Lola","Jade","Eva","Lina","Rose","Mila","Agathe","Alix","Constance","Victoire","Garance","Iris","Margot","Noémie","Célia","Apolline","Aurore","Delphine","Solène","Pauline","Justine","Coralie","Émilie","Clémence","Héloïse","Blanche","Violette","Mathilde"],
+      "namesMale": ["Lucas","Hugo","Louis","Gabriel","Nathan","Théo","Arthur","Jules","Léo","Raphaël","Antoine","Baptiste","Maxime","Julien","Nicolas","Pierre","Étienne","Mathis","Enzo","Adrien"],
+      "surnames": ["Moreau","Lefevre","Girard","Bernard","Rousseau","Fontaine","Lambert","Dubois","Martin","Thomas","Robert","Richard","Petit","Roux","Simon","Michel","Leroy","Fournier","André","Mercier","Durand","Laurent","Faure","Blanc","Guerin","Muller","Henry","Roussel","Nicolas","Perrin","Morel","Mathieu","Clement","Gauthier","Dumont","Marchand","Noel","Meyer","Renard","Masson","Barbier","Deschamps","Chevalier","Charpentier","Fabre","Aubert","Bertrand","Colin","Vidal","Caron"] },
+
+    { "tr": "Alman", "en": "German",
+      "country": {"tr":"Almanya","en":"Germany"},
+      "cities": [{"tr":"Berlin","en":"Berlin"},{"tr":"Münih","en":"Munich"},{"tr":"Hamburg","en":"Hamburg"},{"tr":"Köln","en":"Cologne"},{"tr":"Frankfurt","en":"Frankfurt"}],
+      "names": ["Anna","Lena","Hannah","Sophie","Mia","Emma","Laura","Frieda","Marlene","Lea","Clara","Leni","Mathilda","Johanna","Luise","Ida","Greta","Nele","Emilia","Charlotte"],
+      "namesMale": ["Maximilian","Lukas","Paul","Felix","Jonas","Leon","Finn","Elias","Noah","Ben","Luca","Moritz","Julian","David","Tim","Niklas","Sebastian","Philipp","Simon","Tobias"],
+      "surnames": ["Schneider","Fischer","Weber","Wagner","Becker","Hoffmann","Klein","Richter","Müller","Schmidt","Meyer","Schulz","Wolf","Krüger","Zimmermann","Braun","Hofmann","Werner","Schwarz","Lange"] },
+
+    { "tr": "İtalyan", "en": "Italian",
+      "country": {"tr":"İtalya","en":"Italy"},
+      "cities": [{"tr":"Roma","en":"Rome"},{"tr":"Milano","en":"Milan"},{"tr":"Napoli","en":"Naples"},{"tr":"Floransa","en":"Florence"},{"tr":"Venedik","en":"Venice"}],
+      "names": ["Giulia","Sofia","Alessia","Chiara","Martina","Beatrice","Francesca","Valentina","Ilaria","Aurora","Ginevra","Alice","Emma","Giorgia","Ludovica","Camilla","Elena","Noemi","Bianca","Vittoria","Anna","Laura","Sara","Federica","Silvia","Marta","Alessandra","Roberta","Simona","Cristina","Paola","Elisa","Greta","Nicole","Rebecca","Arianna","Caterina","Serena","Melissa","Veronica","Eleonora","Irene","Lucia","Gaia","Viola","Azzurra","Diana","Ottavia","Matilde","Benedetta"],
+      "namesMale": ["Marco","Luca","Matteo","Alessandro","Francesco","Andrea","Lorenzo","Leonardo","Gabriele","Riccardo","Tommaso","Edoardo","Federico","Davide","Simone","Stefano","Antonio","Giovanni","Paolo","Giuseppe"],
+      "surnames": ["Rossi","Ferrari","Bianchi","Romano","Colombo","Ricci","Marino","Greco","Esposito","Russo","Gallo","Conti","Villa","Moretti","Bruno","Rizzo","Costa","Fontana","Barbieri","Mancini","Lombardi","Giordano","Fumagalli","Ferrara","Rinaldi","Farina","Serra","Leone","Longo","Martini","Mariani","Caruso","Ferraro","Santoro","Pellegrini","De Luca","Marchetti","Parisi","Sartori","Vitale","Testa","Grasso","Coppola","Sorrentino","Basile","Amato","Piras","Barone","Bianco","Monti"] },
+
+    { "tr": "İspanyol", "en": "Spanish",
+      "country": {"tr":"İspanya","en":"Spain"},
+      "cities": [{"tr":"Madrid","en":"Madrid"},{"tr":"Barselona","en":"Barcelona"},{"tr":"Valencia","en":"Valencia"},{"tr":"Sevilla","en":"Seville"},{"tr":"Malaga","en":"Málaga"}],
+      "names": ["Lucía","Sofía","Martina","Paula","Valeria","Carmen","Elena","Alba","Noa","Julia","Isabella","María","Daniela","Sara","Carla","Marta","Claudia","Vega","Aitana","Adriana","Andrea","Natalia","Laura","Alicia","Blanca","Irene","Ainhoa","Nuria","Rocío","Beatriz","Cristina","Silvia","Marina","Patricia","Raquel","Teresa","Elisa","Ángela","Diana","Sandra","Mercedes","Pilar","Rosa","Inma","Yolanda","Esperanza","Lourdes","Montserrat","Encarna","Consuelo"],
+      "namesMale": ["Diego","Javier","Alejandro","Pablo","Carlos","Mateo","Adrián","Iker","Marcos","Hugo","Álvaro","Rodrigo","Sergio","Ignacio","Gonzalo","Emilio","Nicolás","Bruno","Andrés","Guillermo"],
+      "surnames": ["García","Martínez","López","Sánchez","Torres","Ramírez","Ortega","Navarro","González","Fernández","Rodríguez","Gómez","Díaz","Ruiz","Morales","Suárez","Castro","Ortiz","Delgado","Vargas","Romero","Alonso","Gutiérrez","Molina","Serrano","Blanco","Iglesias","Medina","Cortés","Herrera","Peña","Reyes","Cabrera","Guerrero","Prieto","Cano","Nieto","Santos","Lozano","Marín","Rubio","Sanz","Crespo","Pascual","Ibáñez","Vidal","Soto","Bravo","Campos","Aguilar"] },
+
+    { "tr": "Rus", "en": "Russian",
+      "country": {"tr":"Rusya","en":"Russia"},
+      "cities": [{"tr":"Moskova","en":"Moscow"},{"tr":"Sankt Petersburg","en":"Saint Petersburg"},{"tr":"Novosibirsk","en":"Novosibirsk"},{"tr":"Yekaterinburg","en":"Yekaterinburg"},{"tr":"Kazan","en":"Kazan"}],
+      "names": ["Anastasia","Ekaterina","Polina","Yulia","Ksenia","Natalia","Sofia","Irina","Alina","Daria","Maria","Elizaveta","Anna","Viktoria","Tatiana","Vera","Olga","Nika","Yelena","Marina"],
+      "namesMale": ["Ivan","Dmitri","Alexei","Sergei","Nikolai","Mikhail","Andrei","Pavel","Vladimir","Boris","Yuri","Igor","Viktor","Konstantin","Artem","Denis","Maxim","Roman","Stepan","Anton"],
+      "surnames": ["Ivanova","Petrova","Smirnova","Volkova","Sokolova","Popova","Orlova","Morozova","Kuzmina","Lebedeva","Novikova","Mikhailova","Zaitseva","Belova","Egorova","Nikitina","Pavlova","Semenova","Kozlova","Fedorova"] },
+
+    { "tr": "Japon", "en": "Japanese",
+      "country": {"tr":"Japonya","en":"Japan"},
+      "cities": [{"tr":"Tokyo","en":"Tokyo"},{"tr":"Osaka","en":"Osaka"},{"tr":"Kyoto","en":"Kyoto"},{"tr":"Yokohama","en":"Yokohama"},{"tr":"Nagoya","en":"Nagoya"}],
+      "names": ["Yuki","Sakura","Hina","Aoi","Riko","Mei","Nanami","Emi","Yui","Hana","Haruka","Mio","Yuna","Ayano","Rin","Kaori","Momo","Sora","Akari","Yumi","Misaki","Yuka","Ai","Nozomi","Kanon","Miyu","Sayaka","Chihiro","Natsumi","Kokoro","Ami","Erika","Wakana","Sana","Airi","Kanna","Reina","Tsubaki","Shiori","Himari","Koharu","Ichika","Anzu","Karin","Rio","Yuina","Mizuki","Fuka","Nanase","Yukina"],
+      "namesMale": ["Haruto","Yuto","Sota","Ren","Riku","Kaito","Daiki","Kazuki","Shota","Takumi","Kenji","Hiroshi","Takeshi","Ryo","Sho","Tatsuya","Naoki","Yamato","Ryusei","Souta"],
+      "surnames": ["Tanaka","Suzuki","Yamamoto","Watanabe","Kobayashi","Nakamura","Saito","Ito","Takahashi","Yoshida","Yamada","Matsumoto","Inoue","Kimura","Kato","Yoshikawa","Sasaki","Yamaguchi","Matsui","Hayashi","Shimizu","Yamazaki","Mori","Abe","Ikeda","Hashimoto","Yamashita","Ishikawa","Nakajima","Maeda","Fujita","Ogawa","Goto","Okada","Hasegawa","Murakami","Kondo","Ishii","Sakamoto","Endo","Aoki","Fujii","Nishimura","Fukuda","Ota","Miura","Okamoto","Matsuda","Nakagawa","Harada"] },
+
+    { "tr": "Koreli", "en": "Korean",
+      "country": {"tr":"Güney Kore","en":"South Korea"},
+      "cities": [{"tr":"Seul","en":"Seoul"},{"tr":"Busan","en":"Busan"},{"tr":"Incheon","en":"Incheon"},{"tr":"Daegu","en":"Daegu"},{"tr":"Daejeon","en":"Daejeon"}],
+      "names": ["Ji-a","Seo-yeon","Min-ji","Ha-eun","Yoon-ah","Soo-bin","Eun-ji","Da-eun","Chae-won","Na-eun","Ji-woo","Seo-ah","Ha-yoon","Min-ah","So-yi","Ye-jin","Su-a","Da-hye","Yu-jin","Hye-jin","Ye-eun","Da-som","Bo-ra","Su-jin","Hyo-joo","Yoon-seo","Ga-eun","Se-yeon","Hae-won","Ji-yeon","Soo-yeon","Na-yeon","Eun-bi","Ah-young","Yeon-woo","Chae-yeon","Ha-rin","Ji-min","Bo-eun","Song-yi","Yu-na","Min-kyung","Sun-hwa","Kyung-mi","Jung-eun","Hee-jin","Mi-rae","Da-bin","Woo-ri","Yeon-hee"],
+      "namesMale": ["Min-jun","Ji-ho","Seo-jun","Do-yoon","Joon-ho","Tae-yang","Jun-seo","Hyun-woo","Min-seok","Dong-hyun","Sung-min","Jae-hyun","Woo-jin","Kyung-soo","Tae-hyung","Sang-hoon","Young-jun","Jin-woo","Hyun-jun","Seung-min"],
+      "surnames": ["Kim","Lee","Park","Choi","Jung","Kang","Yoon","Han","Lim","Cho","Kwon","Shin","Song","Yoo","Jang","Im","Oh","Seo","Baek","Nam","Hwang","Ahn","Yang","Ryu","Jeon","Hong","Ko","Moon","Yeo","Chae","Bang","Gong","Ju","Pyo","Ha","Gu","Min","Jin","Woo","Byun","Sim","Bae","Do","Gil","Yeom","Ok","Chi","Hyun","Tak","Eom"] },
+
+    { "tr": "Brezilyalı", "en": "Brazilian",
+      "country": {"tr":"Brezilya","en":"Brazil"},
+      "cities": [{"tr":"São Paulo","en":"São Paulo"},{"tr":"Rio de Janeiro","en":"Rio de Janeiro"},{"tr":"Brasília","en":"Brasília"},{"tr":"Salvador","en":"Salvador"},{"tr":"Fortaleza","en":"Fortaleza"}],
+      "names": ["Ana","Beatriz","Camila","Larissa","Juliana","Fernanda","Isabela","Rafaela","Gabriela","Mariana","Valentina","Alice","Laura","Helena","Sophia","Luiza","Manuela","Yasmin","Letícia","Bruna"],
+      "namesMale": ["Gabriel","Lucas","Matheus","Pedro","Rafael","Bruno","Guilherme","Felipe","Diego","Thiago","Eduardo","Rodrigo","André","Vinícius","Leonardo","Daniel","Marcelo","Fábio","César","Vitor"],
+      "surnames": ["Silva","Souza","Oliveira","Pereira","Costa","Ferreira","Almeida","Carvalho","Santos","Rodrigues","Gomes","Martins","Barbosa","Cardoso","Araújo","Ribeiro","Nascimento","Correia","Teixeira","Monteiro"] },
+
+    { "tr": "Çinli", "en": "Chinese",
+      "country": {"tr":"Çin","en":"China"},
+      "cities": [{"tr":"Pekin","en":"Beijing"},{"tr":"Şanghay","en":"Shanghai"},{"tr":"Guangzhou","en":"Guangzhou"},{"tr":"Shenzhen","en":"Shenzhen"},{"tr":"Chengdu","en":"Chengdu"}],
+      "names": ["Wei","Fang","Jing","Li","Min","Yan","Mei","Xiu","Ling","Hui","Juan","Ting","Ying","Xin","Yue","Qing","Rui","Xue","Ping","Lan","Na","Hong","Yun","Jie","Fen","Zhen","Hua","Xia","Ni","Yi","Xiang","Jiao","Xiaoyan","Meifang","Lihua","Yanping","Xiaomei","Hongyan","Shuang","Jinghua","Yuling","Aiying","Guihua","Meiling","Xiaoli","Yingying","Chunhua","Baoli","Cuiying","Fenglian"],
+      "namesMale": ["Wei","Jian","Hao","Ming","Feng","Lei","Chen","Tao","Bo","Kai","Long","Peng","Jun","Yong","Gang","Bin","Cheng","Zhi","Jie","Rui"],
+      "surnames": ["Wang","Li","Zhang","Liu","Chen","Yang","Zhao","Huang","Zhou","Wu","Xu","Sun","Ma","Zhu","Guo","He","Gao","Lin","Luo","Song","Tang","Han","Feng","Cao","Peng","Dong","Yu","Xiao","Cheng","Yuan","Pan","Jiang","Cai","Kong","Meng","Shen","Fan","Tan","Wei","Lu","Deng","Xie","Hu","Zheng","Dai","Qiu","Bai","Duan","Lei","Ren"] },
+
+    { "tr": "İsveçli", "en": "Swedish",
+      "country": {"tr":"İsveç","en":"Sweden"},
+      "cities": [{"tr":"Stockholm","en":"Stockholm"},{"tr":"Göteborg","en":"Gothenburg"},{"tr":"Malmö","en":"Malmö"},{"tr":"Uppsala","en":"Uppsala"},{"tr":"Västerås","en":"Västerås"}],
+      "names": ["Elsa","Astrid","Linnea","Freja","Ebba","Agnes","Klara","Ida","Maja","Wilma","Alice","Julia","Elin","Saga","Alva","Tuva","Signe","Stina","Nora","Sara"],
+      "namesMale": ["Erik","Oskar","Alexander","William","Gustav","Anton","Viktor","Emil","Filip","Isak","Hugo","Axel","Elias","Vincent","Theo","Adam","Ludvig","Sigge","Melker","Rasmus"],
+      "surnames": ["Andersson","Johansson","Karlsson","Nilsson","Eriksson","Larsson","Olsson","Persson","Svensson","Gustafsson","Berg","Lindqvist","Björk","Lundgren","Håkansson","Bergström","Holm","Sandberg","Åberg","Lind"] },
+
+    { "tr": "Meksikalı", "en": "Mexican",
+      "country": {"tr":"Meksika","en":"Mexico"},
+      "cities": [{"tr":"Meksiko City","en":"Mexico City"},{"tr":"Guadalajara","en":"Guadalajara"},{"tr":"Monterrey","en":"Monterrey"},{"tr":"Puebla","en":"Puebla"},{"tr":"Tijuana","en":"Tijuana"}],
+      "names": ["Guadalupe","María","Juana","Margarita","Leticia","Josefina","Rosa","Teresa","Camila","Ximena","Valeria","Fernanda","Renata","Paulina","Alejandra","Gabriela","Daniela","Sofía","Adriana","Vanessa"],
+      "namesMale": ["Juan","José","Miguel","Luis","Carlos","Fernando","Diego","Ricardo","Alejandro","Eduardo","Francisco","Roberto","Jorge","Raúl","Iván","Emilio","Gerardo","Arturo","Salvador","Octavio"],
+      "surnames": ["Hernández","García","Martínez","López","González","Pérez","Rodríguez","Sánchez","Ramírez","Cruz","Flores","Reyes","Jiménez","Morales","Ortiz","Castillo","Mendoza","Aguilar","Vázquez","Torres"] },
+
+    { "tr": "Hintli", "en": "Indian",
+      "country": {"tr":"Hindistan","en":"India"},
+      "cities": [{"tr":"Mumbai","en":"Mumbai"},{"tr":"Delhi","en":"Delhi"},{"tr":"Bangalore","en":"Bangalore"},{"tr":"Chennai","en":"Chennai"},{"tr":"Kalküta","en":"Kolkata"}],
+      "names": ["Ananya","Priya","Isha","Kavya","Diya","Riya","Sanya","Aditi","Neha","Pooja","Meera","Ishita","Anika","Tara","Naina","Simran","Divya","Nisha","Pallavi","Shreya"],
+      "namesMale": ["Arjun","Aditya","Rohan","Vikram","Aarav","Karan","Rahul","Amit","Sanjay","Rajesh","Vivek","Ravi","Suresh","Manoj","Ajay","Deepak","Anil","Sunil","Nikhil","Varun"],
+      "surnames": ["Sharma","Verma","Gupta","Reddy","Nair","Iyer","Patel","Chauhan","Malhotra","Mehta","Rao","Kapoor","Joshi","Desai","Bhatt","Trivedi","Pillai","Menon","Choudhary","Bose"] },
+
+    { "tr": "Yunan", "en": "Greek",
+      "country": {"tr":"Yunanistan","en":"Greece"},
+      "cities": [{"tr":"Atina","en":"Athens"},{"tr":"Selanik","en":"Thessaloniki"},{"tr":"Patras","en":"Patras"},{"tr":"İraklion","en":"Heraklion"},{"tr":"Larissa","en":"Larissa"}],
+      "names": ["Eleni","Sofia","Maria","Katerina","Dimitra","Ioanna","Anastasia","Vasiliki","Athina","Christina","Georgia","Foteini","Despina","Nikoletta","Eirini","Panagiota","Angeliki","Stavroula","Chrysoula","Aikaterini"],
+      "namesMale": ["Nikos","Giorgos","Dimitris","Yannis","Kostas","Alexandros","Petros","Vasilis","Panagiotis","Christos","Michalis","Stavros","Ilias","Andreas","Spyros","Thanasis","Manolis","Grigoris","Leonidas","Apostolos"],
+      "surnames": ["Papadopoulos","Nikolaidis","Georgiou","Ioannou","Papas","Dimitriou","Antoniou","Konstantinou","Vasileiou","Christodoulou","Michailidis","Pappas","Stavridis","Angelopoulos","Katsaros","Theodorou","Vlachos","Karamanlis","Economou","Triantafyllou"] },
+
+    { "tr": "Polonyalı", "en": "Polish",
+      "country": {"tr":"Polonya","en":"Poland"},
+      "cities": [{"tr":"Varşova","en":"Warsaw"},{"tr":"Krakow","en":"Kraków"},{"tr":"Łódź","en":"Łódź"},{"tr":"Wrocław","en":"Wrocław"},{"tr":"Poznań","en":"Poznań"}],
+      "names": ["Zofia","Julia","Maja","Zuzanna","Amelia","Hanna","Wiktoria","Natalia","Oliwia","Emilia","Nikola","Alicja","Kinga","Marta","Agnieszka","Katarzyna","Magdalena","Ewa","Barbara","Aleksandra"],
+      "namesMale": ["Jakub","Kacper","Szymon","Filip","Michał","Mateusz","Wojciech","Tomasz","Piotr","Krzysztof","Andrzej","Marcin","Grzegorz","Paweł","Tadeusz","Robert","Dariusz","Zbigniew","Rafał","Sławomir"],
+      "surnames": ["Kowalski","Nowak","Wiśniewski","Wójcik","Kamiński","Lewandowski","Zieliński","Szymański","Woźniak","Kozłowski","Dąbrowski","Zając","Krawczyk","Piotrowski","Grabowski","Pawłowski","Michalski","Król","Wieczorek","Jabłoński"] },
+
+    { "tr": "Arap", "en": "Arab",
+      "country": {"tr":"Lübnan","en":"Lebanon"},
+      "cities": [{"tr":"Beyrut","en":"Beirut"},{"tr":"Trablus","en":"Tripoli"},{"tr":"Sayda","en":"Sidon"},{"tr":"Biblos","en":"Byblos"},{"tr":"Zahle","en":"Zahle"}],
+      "names": ["Layla","Yasmin","Nour","Rania","Dina","Farah","Salma","Maya","Rima","Hala","Lina","Zeina","Amira","Jana","Reem","Nadine","Samira","Leila","Widad","Suha"],
+      "namesMale": ["Omar","Ali","Karim","Yusuf","Hassan","Khalid","Tarek","Fadi","Bilal","Samir","Walid","Adel","Marwan","Nabil","Sami","Ziad","Fares","Rami","Jad","Elias"],
+      "surnames": ["Haddad","Khalil","Mansour","Saad","Nasser","Aziz","Karam","Rahal","Fares","Barakat","Chamoun","Abboud","Sarkis","Nassar","Ghannoum","Boutros","Chidiac","Habib","Sayegh","Younes"] },
+
+    { "tr": "Nijeryalı", "en": "Nigerian",
+      "country": {"tr":"Nijerya","en":"Nigeria"},
+      "cities": [{"tr":"Lagos","en":"Lagos"},{"tr":"Abuja","en":"Abuja"},{"tr":"Kano","en":"Kano"},{"tr":"İbadan","en":"Ibadan"},{"tr":"Port Harcourt","en":"Port Harcourt"}],
+      "names": ["Amara","Chiamaka","Ngozi","Ifeoma","Adaeze","Zainab","Folake","Adaobi","Chidinma","Yewande","Temitope","Bisola","Chinwe","Uchechi","Adanna","Nkechi","Oluchi","Funmilayo","Bimpe","Ronke"],
+      "namesMale": ["Chinedu","Emeka","Uche","Femi","Tunde","Obinna","Ikenna","Chukwuemeka","Kelechi","Nonso","Chidi","Ayodele","Segun","Bayo","Gbenga","Damilare","Yusuf","Kunle","Wale","Adewale"],
+      "surnames": ["Okafor","Eze","Adeyemi","Okonkwo","Balogun","Nwosu","Afolabi","Uche","Chukwu","Ojo","Adebayo","Olawale","Nnamdi","Ibeh","Nwachukwu","Obi","Anyanwu","Madu","Onyema","Ekwueme"] },
+
+    { "tr": "Vietnamlı", "en": "Vietnamese",
+      "country": {"tr":"Vietnam","en":"Vietnam"},
+      "cities": [{"tr":"Hanoi","en":"Hanoi"},{"tr":"Ho Chi Minh Kenti","en":"Ho Chi Minh City"},{"tr":"Da Nang","en":"Da Nang"},{"tr":"Hue","en":"Hue"},{"tr":"Can Tho","en":"Can Tho"}],
+      "names": ["Linh","Huong","Mai","Trang","Thao","Anh","Ngoc","Hoa","Lan","Thu","Yen","Chi","Kim","Phuong","Hanh","Nhi","Quynh","Tam","My","Van"],
+      "namesMale": ["Minh","Duc","Hung","Nam","Long","Khoa","Tuan","Hai","Son","Phong","Quang","Thanh","Dat","Tien","Hieu","Vinh","Cuong","Bao","Thien","Khang"],
+      "surnames": ["Nguyen","Tran","Le","Pham","Hoang","Vu","Dang","Bui","Do","Ngo","Vo","Dinh","Phan","Truong","Ly","Mai","Ha","Duong","Cao","Luu"] },
+
+    { "tr": "Ukraynalı", "en": "Ukrainian",
+      "country": {"tr":"Ukrayna","en":"Ukraine"},
+      "cities": [{"tr":"Kyiv","en":"Kyiv"},{"tr":"Harkiv","en":"Kharkiv"},{"tr":"Odessa","en":"Odesa"},{"tr":"Lviv","en":"Lviv"},{"tr":"Dnipro","en":"Dnipro"}],
+      "names": ["Sofiia","Anastasiia","Yuliia","Kateryna","Nataliya","Oksana","Iryna","Diana","Marta","Solomiia","Vira","Halyna","Yaryna","Khrystyna","Bohdana","Alina","Roksolana","Lesya","Ulyana","Zoriana"],
+      "namesMale": ["Oleh","Andriy","Bohdan","Taras","Dmytro","Roman","Yaroslav","Viktor","Mykola","Petro","Ihor","Serhii","Oleksandr","Vasyl","Yevhen","Maksym","Denys","Ruslan","Vadym","Kyrylo"],
+      "surnames": ["Shevchenko","Kovalenko","Boyko","Melnyk","Tkachenko","Kravchenko","Bondarenko","Moroz","Rudenko","Savchenko","Symonenko","Marchenko","Pavlenko","Panchenko","Klymenko","Yurchenko","Doroshenko","Levchenko","Hrytsenko","Romanenko"] },
+
+    { "tr": "Portekizli", "en": "Portuguese",
+      "country": {"tr":"Portekiz","en":"Portugal"},
+      "cities": [{"tr":"Lizbon","en":"Lisbon"},{"tr":"Porto","en":"Porto"},{"tr":"Braga","en":"Braga"},{"tr":"Coimbra","en":"Coimbra"},{"tr":"Faro","en":"Faro"}],
+      "names": ["Beatriz","Matilde","Leonor","Carolina","Mariana","Francisca","Inês","Rita","Sofia","Constança","Madalena","Joana","Catarina","Margarida","Ana","Filipa","Luísa","Teresa","Marta","Diana"],
+      "namesMale": ["João","Miguel","Tiago","Rodrigo","André","Bruno","Duarte","Gonçalo","Vasco","Simão","Diogo","Afonso","Manuel","Pedro","Ricardo","Nuno","Hugo","Rui","Paulo","Filipe"],
+      "surnames": ["Silva","Santos","Ferreira","Pereira","Costa","Rodrigues","Martins","Carvalho","Gonçalves","Teixeira","Alves","Sousa","Marques","Fonseca","Nunes","Correia","Machado","Neves","Cardoso","Lopes"] },
+
+    { "tr": "Amerikalı", "en": "American",
+      "country": {"tr":"Amerika Birleşik Devletleri","en":"United States"},
+      "cities": [{"tr":"New York","en":"New York"},{"tr":"Los Angeles","en":"Los Angeles"},{"tr":"Chicago","en":"Chicago"},{"tr":"Miami","en":"Miami"},{"tr":"Houston","en":"Houston"}],
+      "names": ["Emma","Olivia","Ava","Sophia","Isabella","Madison","Abigail","Emily","Harper","Ella","Scarlett","Grace","Chloe","Victoria","Riley","Aria","Zoey","Nora","Hazel","Violet"],
+      "namesMale": ["Liam","Noah","Mason","Ethan","Jacob","Michael","Alexander","William","Benjamin","Daniel","Logan","Jackson","Sebastian","Caleb","Ryan","Nathan","Dylan","Christian","Austin","Cameron"],
+      "surnames": ["Smith","Johnson","Williams","Brown","Jones","Garcia","Miller","Davis","Rodriguez","Martinez","Wilson","Anderson","Taylor","Thomas","Moore","Jackson","Martin","Lee","Perez","Thompson"] }
+  ],
+
+  "JEWELRY": [
+    {"tr":"Takı yok", "en":"no jewelry", "none": true},
+    {"tr":"İnce altın kolye", "en":"a delicate gold necklace"},
+    {"tr":"İnci küpeler", "en":"pearl earrings"},
+    {"tr":"Halka küpeler", "en":"hoop earrings"},
+    {"tr":"Katmanlı ince kolyeler", "en":"layered delicate necklaces"},
+    {"tr":"Gümüş bilezik", "en":"a silver bracelet"},
+    {"tr":"Burun halkası", "en":"a small nose ring"},
+    {"tr":"Kalın zincir kolye", "en":"a chunky chain necklace"},
+    {"tr":"Zarif bir kol saati", "en":"an elegant wristwatch"},
+    {"tr":"Üst üste takılmış ince yüzükler", "en":"a stack of delicate rings"},
+    {"tr":"Kristal/taşlı küpeler", "en":"crystal-embellished earrings"},
+    {"tr":"Sallantılı uzun küpeler", "en":"long dangling earrings"},
+    {"tr":"Siyah bir boyunbağı (choker)", "en":"a black choker"},
+    {"tr":"Dikenli/spike detaylı bilezik", "en":"a spiked bracelet"},
+    {"tr":"Pentagram kolye ucu", "en":"a pentagram pendant necklace"},
+    {"tr":"Siyah gauge küpeler", "en":"black gauge earrings"},
+    {"tr":"Katmanlı kalın zincirler", "en":"layered chunky chains"}
+  ],
+
+  "SHOES": [
+    {"tr":"Beyaz spor ayakkabı (sneaker)", "en":"white sneakers"},
+    {"tr":"Topuklu ayakkabı", "en":"high heels"},
+    {"tr":"Bilek boy bot", "en":"ankle boots"},
+    {"tr":"Bantlı sandalet", "en":"strappy sandals"},
+    {"tr":"Deri loafer", "en":"leather loafers"},
+    {"tr":"Bez spor ayakkabı (converse tarzı)", "en":"canvas sneakers"},
+    {"tr":"Platform ayakkabı", "en":"platform shoes"},
+    {"tr":"Bale tarzı düz ayakkabı (babet)", "en":"ballet flats"},
+    {"tr":"Diz üstü çizme", "en":"knee-high boots"},
+    {"tr":"Terlik / flip-flop", "en":"flip-flop sandals"},
+    {"tr":"Espadril", "en":"espadrilles"},
+    {"tr":"Kovboy botu", "en":"cowboy boots"},
+    {"tr":"Kalın tabanlı platform bot", "en":"chunky platform boots"},
+    {"tr":"Siyah kombat bot", "en":"black combat boots"},
+    {"tr":"Tokalı Mary Jane platform ayakkabı", "en":"buckled Mary Jane platforms"}
+  ],
+
+  "ACCESSORIES": [
+    {"tr":"Eklenti yok", "en":"no additional accessories", "none": true},
+    {"tr":"Güneş gözlüğü", "en":"sunglasses"},
+    {"tr":"Bucket şapka", "en":"a bucket hat"},
+    {"tr":"Bere", "en":"a beret"},
+    {"tr":"Omuz çantası", "en":"a shoulder bag"},
+    {"tr":"Küçük sırt çantası", "en":"a small backpack"},
+    {"tr":"El çantası (clutch)", "en":"a small clutch bag"},
+    {"tr":"Kaşkol / atkı", "en":"a scarf"},
+    {"tr":"İnce kemer", "en":"a thin belt"},
+    {"tr":"File eldiven", "en":"fishnet gloves"},
+    {"tr":"Zincirli cüzdan", "en":"a chain wallet"},
+    {"tr":"Yuvarlak koyu güneş gözlüğü", "en":"round dark sunglasses"},
+    {"tr":"Çivili/rugan kemer", "en":"a studded belt"},
+    {"tr":"Parmaksız eldiven", "en":"fingerless gloves"}
+  ],
+
+  "BODY_TYPES": [
+    {"tr":"İnce yapılı", "en":"slender build"},
+    {"tr":"Orta yapılı", "en":"average build"},
+    {"tr":"Atletik yapılı", "en":"athletic build"},
+    {"tr":"Kum saati yapılı", "en":"hourglass build"},
+    {"tr":"Uzun ve fit yapılı", "en":"tall and fit build"},
+    {"tr":"Dolgun ve kıvrımlı yapılı", "en":"curvy, full-figured build"},
+    {"tr":"Narin ve zarif yapılı", "en":"petite and delicate build"},
+    {"tr":"Güçlü ve kaslı yapılı", "en":"strong, toned athletic build"}
+  ],
+
+  "SKIN_TONES": [
+    {"tr":"Çok açık / porselen", "en":"porcelain-pale"},
+    {"tr":"Açık ton", "en":"fair"},
+    {"tr":"Açık zeytin tonu", "en":"light olive"},
+    {"tr":"Bal rengi, güneş öpücüklü", "en":"sun-kissed tan"},
+    {"tr":"Orta zeytin tonu", "en":"medium olive"},
+    {"tr":"Karamel tonu", "en":"caramel"},
+    {"tr":"Altın bronzlaşmış ton", "en":"golden tan"},
+    {"tr":"Koyu bronz", "en":"deep bronze"},
+    {"tr":"Zengin koyu/abanoz tonu", "en":"rich deep ebony"}
+  ],
+
+  "HAIR_COLORS": [
+    {"tr":"Küllü sarışın", "en":"ash blonde"},
+    {"tr":"Sarışın", "en":"blonde"},
+    {"tr":"Bakır kızıl", "en":"copper red"},
+    {"tr":"Gece siyahı", "en":"raven black"},
+    {"tr":"Kahverengi kestane", "en":"chestnut brown"},
+    {"tr":"Buğday sarısı", "en":"honey blonde"},
+    {"tr":"Gümüşi gri", "en":"silver-grey"},
+    {"tr":"Platin sarışın", "en":"platinum blonde"},
+    {"tr":"Bordo/mürdüm tonları", "en":"deep burgundy"},
+    {"tr":"Pastel pembe", "en":"pastel pink"},
+    {"tr":"Karamel balyaj", "en":"caramel balayage"},
+    {"tr":"Jet siyahı", "en":"jet black"},
+    {"tr":"Koyu kahverengi", "en":"dark brown"},
+    {"tr":"Kızıl kahve (oburn)", "en":"auburn"},
+    {"tr":"Çilek sarışını", "en":"strawberry blonde"},
+    {"tr":"Gümüşi beyaz", "en":"silvery white"},
+    {"tr":"Pastel lavanta", "en":"pastel lavender"},
+    {"tr":"Pastel mint yeşili", "en":"pastel mint green"},
+    {"tr":"Canlı neon pembe (fantazi)", "en":"vivid neon pink"},
+    {"tr":"Mor / eflatun", "en":"deep violet purple"},
+    {"tr":"Siyah-beyaz ayrık renkli (split-dye)", "en":"black-and-white split-dye"}
+  ],
+
+  "HAIR_STYLES": [
+    {"tr":"dalgalı", "en":"wavy"},
+    {"tr":"düz ve uzun", "en":"long straight"},
+    {"tr":"topuz yapılı", "en":"pinned up in a bun"},
+    {"tr":"kısa bob", "en":"short bob"},
+    {"tr":"katmanlı, hacimli", "en":"layered, voluminous"},
+    {"tr":"kısa kesim", "en":"short cut"},
+    {"tr":"yüksek atkuyruğu", "en":"in a high ponytail"},
+    {"tr":"Fransız örgüsü", "en":"styled in a French braid"},
+    {"tr":"traşlı yanlarla undercut", "en":"an undercut with shaved sides"},
+    {"tr":"uzay topuzları (space buns)", "en":"styled in space buns"},
+    {"tr":"düz kesim kâkül ile uzun düz saç", "en":"long straight with blunt bangs"},
+    {"tr":"kutu örgüler (box braids)", "en":"styled in box braids"},
+    {"tr":"ikiz kuyruklar (pigtail)", "en":"styled in twin pigtails"},
+    {"tr":"kısa pixie kesim", "en":"a short pixie cut"},
+    {"tr":"kırışık/crimped saç", "en":"crimped"},
+    {"tr":"mohawk esintili, cesur bir kesim", "en":"a bold mohawk-inspired style"},
+    {"tr":"yumuşak perde kâkül ile doğal, zahmetsiz hacimli", "en":"styled with soft curtain bangs and natural, effortless volume"},
+    {"tr":"kaygan, parlak, editoryal fön", "en":"a sleek, glossy editorial blowout"},
+    {"tr":"doğal, yarısı toplu yarısı açık saç stili", "en":"a natural half-up half-down style"},
+    {"tr":"kaygan, dramatik dalgalar ve parlak, baştan çıkarıcı bir final", "en":"sleek, dramatic waves with a glossy, sultry finish"}
+  ],
+
+  "EYE_COLORS": [
+    {"tr":"Koyu kahve", "en":"dark brown"},
+    {"tr":"Siyah", "en":"black"},
+    {"tr":"Mavi", "en":"blue"},
+    {"tr":"Yeşil", "en":"green"},
+    {"tr":"Ela", "en":"hazel"},
+    {"tr":"Gri", "en":"gray"},
+    {"tr":"Amber", "en":"amber"},
+    {"tr":"Menekşe/mor", "en":"violet"}
+  ],
+
+  "FACE_SHAPES": [
+    {"tr":"Belirgin elmacık kemikleri", "en":"sharp cheekbones"},
+    {"tr":"Oval yüz hattı", "en":"an oval face"},
+    {"tr":"Kalp şeklinde yüz", "en":"a heart-shaped face"},
+    {"tr":"Köşeli çene hattı", "en":"a defined jawline"},
+    {"tr":"Yuvarlak hatlar", "en":"soft rounded features"},
+    {"tr":"Kare çene hattı", "en":"a square jawline"},
+    {"tr":"Uzun ve ince yüz hattı", "en":"a long, narrow face"},
+    {"tr":"Elmas şeklinde yüz", "en":"a diamond-shaped face"},
+    {"tr":"Büyük, ceylan gözlü, sıcak ve genç bir ışıltıya sahip yumuşak kalp şeklinde bir yüz", "en":"a soft, heart-shaped face with big, doe-like eyes and a warm, youthful glow"},
+    {"tr":"İri ceylan gözlü, dolgun ve yumuşak yanaklı, bebeksi (neotenik) yuvarlak bir yüz", "en":"a round, neotenic baby-face with large doe eyes and soft, full cheeks"},
+    {"tr":"İri ceylan gözlü, nazik ve güven veren bir sıcaklığa sahip, zahmetsizce yumuşak bir yüz", "en":"an effortlessly soft face with wide, doe-like eyes and a gentle, high-trust warmth"},
+    {"tr":"İri ceylan gözlü, tatlı ve masum bir ifadeye sahip, ince oyuncak bebek gibi bir yüz", "en":"a delicate, doll-like face with large doe eyes and a sweetly innocent expression"},
+    {"tr":"İfadeli ceylan gözlere ve doğal, ulaşılabilir bir çekiciliğe sahip yumuşak yuvarlak hatlı bir yüz", "en":"a softly rounded face with expressive doe eyes and a naturally approachable charm"},
+    {"tr":"Yüksek, heykelsi elmacık kemikleri ve etkileyici, editoryal bir bakış", "en":"high, sculpted cheekbones with a striking, editorial gaze"},
+    {"tr":"Keskin, köşeli hatlara ve hükmedici, yüksek moda duruşuna sahip bir yüz", "en":"a sharp, angular face with a commanding, high-fashion presence"},
+    {"tr":"Sıcak, samimi bir gülümseme ve hafif çillere sahip, doğal güzellikte bir yüz", "en":"a naturally pretty face with a warm, easygoing smile and light freckles"},
+    {"tr":"Rahat ve ulaşılabilir bir sıcaklığa sahip, taze ve sade bir yüz", "en":"a fresh, wholesome face with a relaxed, approachable warmth"},
+    {"tr":"İçin için yanan, yarı kapalı gözlere ve manyetik bir çekiciliğe sahip, baştan çıkarıcı bir yüz", "en":"a sultry, striking face with smoldering, half-lidded eyes and a magnetic allure"},
+    {"tr":"Gizemli, baştan çıkarıcı bir bakışa sahip, belirgin elmacık kemikleri", "en":"sharp cheekbones with a mysterious, seductive gaze"}
+  ],
+
+  "MARKS": [
+    {"tr":"Sol yanakta küçük bir ben", "en":"a small beauty mark on the left cheek"},
+    {"tr":"Burun üzerinde hafif çiller", "en":"light freckles across the nose"},
+    {"tr":"Kaşta ince bir iz", "en":"a faint scar through one eyebrow"},
+    {"tr":"Belirgin gamzeler", "en":"pronounced dimples"},
+    {"tr":"Göz altında zarif bir çil deseni", "en":"a delicate scatter of freckles beneath the eyes"},
+    {"tr":"Üst dudakta küçük bir ben", "en":"a small mole above the lip"},
+    {"tr":"Boyunda küçük bir dövme", "en":"a small tattoo on the neck"},
+    {"tr":"Kaşta piercing", "en":"an eyebrow piercing"},
+    {"tr":"Burun piercingi", "en":"a delicate nose piercing"},
+    {"tr":"Septum piercing", "en":"a septum piercing"},
+    {"tr":"Kulak arkasında küçük bir dövme", "en":"a small tattoo behind the ear"},
+    {"tr":"Genişletilmiş (gauge) kulak piercingi", "en":"stretched gauge ear piercings"}
+  ],
+
+  "ERAS": [
+    {"tr":"Minimalist modern", "en":"modern minimalist"},
+    {"tr":"Sokak stili (streetwear)", "en":"streetwear-inspired"},
+    {"tr":"Spor şık (athleisure)", "en":"athleisure"},
+    {"tr":"Sessiz lüks (quiet luxury)", "en":"quiet luxury"},
+    {"tr":"Bohem", "en":"bohemian"},
+    {"tr":"Y2K esintili", "en":"Y2K-inspired"},
+    {"tr":"Dark academia", "en":"dark academia"},
+    {"tr":"Kırsal / cottagecore", "en":"cottagecore"},
+    {"tr":"Grunge esintili", "en":"grunge-inspired"},
+    {"tr":"Klasik zarafet (old money)", "en":"old-money classic elegance"},
+    {"tr":"Gotik", "en":"gothic"},
+    {"tr":"Punk", "en":"punk"},
+    {"tr":"E-girl / alternatif", "en":"e-girl alternative"},
+    {"tr":"Cybergoth", "en":"cybergoth"},
+    {"tr":"Harajuku / kawaii", "en":"Harajuku kawaii"},
+    {"tr":"Gotik lolita", "en":"gothic lolita"},
+    {"tr":"Emo / scene", "en":"emo scene"},
+    {"tr":"Metalhead", "en":"metalhead"},
+    {"tr":"Skate punk", "en":"skate punk"},
+    {"tr":"Rave / cyber", "en":"rave cyber"},
+    {"tr":"Preppy (klasik okul şıklığı)", "en":"preppy"},
+    {"tr":"Sahil büyükannesi (coastal grandmother) tarzı", "en":"coastal grandmother"},
+    {"tr":"Indie sleaze", "en":"indie sleaze"},
+    {"tr":"Clean girl (sade-bakımlı) tarzı", "en":"clean girl"},
+    {"tr":"Mafya eşi (mob wife) estetiği", "en":"mob wife aesthetic"},
+    {"tr":"Coquette (kız çocuğu-romantik) tarzı", "en":"coquette"},
+    {"tr":"Dopamin giyimi (canlı renkli)", "en":"dopamine dressing"},
+    {"tr":"Normcore (sıradan şıklık)", "en":"normcore"},
+    {"tr":"Maksimalist", "en":"maximalist"},
+    {"tr":"Art hoe (sanatçı) tarzı", "en":"art hoe"},
+    {"tr":"VSCO girl tarzı", "en":"VSCO girl"},
+    {"tr":"Erkeksi şık (tomboy chic)", "en":"tomboy chic"},
+    {"tr":"Glam rock", "en":"glam rock"},
+    {"tr":"Safari şıklığı", "en":"safari chic"},
+    {"tr":"Askeri esintili", "en":"military-inspired"},
+    {"tr":"Western kovboy kız tarzı", "en":"western cowgirl"},
+    {"tr":"Tropik tatil beldesi giyimi", "en":"tropical resort wear"},
+    {"tr":"İskandinav minimalizmi", "en":"Scandinavian minimalist"},
+    {"tr":"Avangard", "en":"avant-garde"},
+    {"tr":"Steampunk", "en":"steampunk"},
+    {"tr":"Retro 70'ler disko", "en":"retro 70s disco"},
+    {"tr":"Retro 80'ler neon", "en":"retro 80s neon"},
+    {"tr":"Retro 90'lar grunge canlanışı", "en":"retro 90s grunge revival"},
+    {"tr":"Barbiecore", "en":"barbiecore"},
+    {"tr":"Fairycore (peri masalı estetiği)", "en":"fairycore"},
+    {"tr":"Royalcore (kraliyet estetiği)", "en":"royalcore"},
+    {"tr":"Techwear", "en":"techwear"},
+    {"tr":"Soft girl tarzı", "en":"soft girl"},
+    {"tr":"Karanlık feminen (dark feminine)", "en":"dark feminine"},
+    {"tr":"Light academia", "en":"light academia"},
+    {"tr":"Gorpcore (outdoor şıklığı)", "en":"gorpcore"},
+    {"tr":"Binicilik şıklığı (equestrian chic)", "en":"equestrian chic"},
+    {"tr":"Denizci şıklığı (nautical)", "en":"nautical chic"},
+    {"tr":"Parisli şıklığı", "en":"Parisian chic"},
+    {"tr":"Sörf/kaykay gündelik tarzı", "en":"surf skate casual"},
+    {"tr":"Festival bohem tarzı", "en":"festival boho"},
+    {"tr":"Hollywood ihtişamı (glam)", "en":"glam Hollywood"},
+    {"tr":"İş gündelik (business casual)", "en":"business casual"},
+    {"tr":"Şehir kaşifi (urban explorer) tarzı", "en":"urban explorer"},
+    {"tr":"Balletcore (bale estetiği)", "en":"balletcore"},
+    {"tr":"Cesur Coquette", "en":"bold coquette"}
+  ],
+
+  "TOPS": [
+    {
+      "tr": "Oversize bir hoodie",
+      "en": "an oversized hoodie"
+    },
+    {
+      "tr": "Crop top",
+      "en": "a crop top"
+    },
+    {
+      "tr": "Basic tişört",
+      "en": "a basic t-shirt"
+    },
+    {
+      "tr": "Düğmeli beyaz gömlek",
+      "en": "a button-up white shirt"
+    },
+    {
+      "tr": "Zarif bir bluz",
+      "en": "an elegant blouse"
+    },
+    {
+      "tr": "Triko kazak",
+      "en": "a knit sweater"
+    },
+    {
+      "tr": "Boğazlı kazak (turtleneck)",
+      "en": "a turtleneck sweater"
+    },
+    {
+      "tr": "Blazer ceket",
+      "en": "a tailored blazer"
+    },
+    {
+      "tr": "Deri ceket",
+      "en": "a leather jacket"
+    },
+    {
+      "tr": "Kot ceket (denim)",
+      "en": "a denim jacket"
+    },
+    {
+      "tr": "Askılı bir top (tank top)",
+      "en": "a tank top"
+    },
+    {
+      "tr": "Dantel detaylı bluz",
+      "en": "a lace-detailed blouse"
+    },
+    {
+      "tr": "Spor sütyeni (antrenman kombinlerinde)",
+      "en": "a sports bra"
+    },
+    {
+      "tr": "Kalın örgü kış kazağı",
+      "en": "a chunky winter knit sweater"
+    },
+    {
+      "tr": "Kolsuz, şık bir üst",
+      "en": "a sleeveless, elegant top"
+    },
+    {
+      "tr": "Kimono tarzı ceket",
+      "en": "a kimono-style jacket"
+    },
+    {
+      "tr": "Şeffaf/organze detaylı bir bluz",
+      "en": "a blouse with sheer organza detailing"
+    },
+    {
+      "tr": "Örgü crop hırka",
+      "en": "a knit crop cardigan"
+    },
+    {
+      "tr": "Puf kollu bluz",
+      "en": "a puff-sleeve blouse"
+    },
+    {
+      "tr": "Body (bodysuit)",
+      "en": "a fitted bodysuit"
+    },
+    {
+      "tr": "Halter yaka üst",
+      "en": "a halter-neck top"
+    },
+    {
+      "tr": "Şeffaf file üst (mesh top)",
+      "en": "a sheer mesh top"
+    },
+    {
+      "tr": "Askısız, vücuda oturan tüp top",
+      "en": "a strapless, tight tube top"
+    },
+    {
+      "tr": "Korse tarzı bir üst",
+      "en": "a corset-style top"
+    },
+    {
+      "tr": "Derin V yakalı bir body",
+      "en": "a plunging V-neck bodysuit"
+    },
+    {
+      "tr": "Fermuarlı deri crop ceket",
+      "en": "a zip-up leather crop jacket"
+    },
+    {
+      "tr": "File detaylı bir crop top",
+      "en": "a fishnet-paneled crop top"
+    },
+    {
+      "tr": "Bralet üst",
+      "en": "a lace bralette top"
+    },
+    {
+      "tr": "Grafik baskılı bant tişörtü",
+      "en": "a graphic band t-shirt"
+    },
+    {
+      "tr": "File uzun kollu üst",
+      "en": "a fishnet long-sleeve top"
+    },
+    {
+      "tr": "Omuzları açık gotik bluz",
+      "en": "a black off-shoulder gothic blouse"
+    },
+    {
+      "tr": "Ekose flanel gömlek",
+      "en": "a plaid flannel shirt"
+    },
+    {
+      "tr": "Kesik kot yelek",
+      "en": "a cropped denim vest"
+    },
+    {
+      "tr": "Fırfırlı Viktorya tarzı bluz",
+      "en": "a ruffled Victorian-style blouse"
+    },
+    {
+      "tr": "Metalik zincir görünümlü üst",
+      "en": "a chainmail-style metallic top"
+    },
+    {
+      "tr": "İpek askılı üst",
+      "en": "a silk camisole top"
+    },
+    {
+      "tr": "Fitilli örgü crop top",
+      "en": "a ribbed knit crop top"
+    },
+    {
+      "tr": "Kruvaze bluz",
+      "en": "a wrap blouse"
+    },
+    {
+      "tr": "Keten düğmeli gömlek",
+      "en": "a linen button-down shirt"
+    },
+    {
+      "tr": "Kaşmir kazak",
+      "en": "a cashmere sweater"
+    },
+    {
+      "tr": "Örgü desenli (cable-knit) kazak",
+      "en": "a cable-knit sweater"
+    },
+    {
+      "tr": "Omuz açık köylü (peasant) bluz",
+      "en": "an off-the-shoulder peasant blouse"
+    },
+    {
+      "tr": "Payetli parti üstü",
+      "en": "a sequined party top"
+    },
+    {
+      "tr": "Saten askılı üst",
+      "en": "a satin slip top"
+    },
+    {
+      "tr": "Kot düğmeli gömlek",
+      "en": "a denim button-up shirt"
+    },
+    {
+      "tr": "Çizgili Breton tişört",
+      "en": "a striped Breton top"
+    },
+    {
+      "tr": "Kadife bluz",
+      "en": "a velvet blouse"
+    },
+    {
+      "tr": "Kesik boy hoodie",
+      "en": "a cropped hoodie"
+    },
+    {
+      "tr": "File uzun kollu katman üstü",
+      "en": "a mesh long-sleeve layering top"
+    },
+    {
+      "tr": "Şişme (puffer) yelek",
+      "en": "a puffer vest"
+    },
+    {
+      "tr": "Tüvit ceket",
+      "en": "a tweed jacket"
+    },
+    {
+      "tr": "Pelerin tarzı üst",
+      "en": "a cape-style top"
+    },
+    {
+      "tr": "Tek omuz üst",
+      "en": "a one-shoulder top"
+    },
+    {
+      "tr": "Peplum bluz",
+      "en": "a peplum blouse"
+    },
+    {
+      "tr": "Fonksiyonel (utility) ceket",
+      "en": "a utility jacket"
+    },
+    {
+      "tr": "Kesik boy bomber ceket",
+      "en": "a cropped bomber jacket"
+    },
+    {
+      "tr": "Kalın örgü hırka",
+      "en": "a chunky cardigan"
+    },
+    {
+      "tr": "Dantel kenarlı askılı üst",
+      "en": "a lace-trimmed camisole"
+    },
+    {
+      "tr": "Bohem işlemeli bluz",
+      "en": "a boho embroidered blouse"
+    },
+    {
+      "tr": "Saten bomber ceket",
+      "en": "a satin bomber jacket"
+    },
+    {
+      "tr": "Omuz dekolteli bluz",
+      "en": "a cold-shoulder blouse"
+    },
+    {
+      "tr": "Fırfırlı atlet",
+      "en": "a ruffled tank top"
+    },
+    {
+      "tr": "Şeffaf şifon bluz",
+      "en": "a sheer chiffon blouse"
+    },
+    {
+      "tr": "Kadife kotlu (corduroy) gömlek ceket",
+      "en": "a corduroy shirt jacket"
+    },
+    {
+      "tr": "Metalik bandeau üst",
+      "en": "a metallic bandeau top"
+    },
+    {
+      "tr": "Püsküllü süet ceket",
+      "en": "a fringe suede jacket"
+    },
+    {
+      "tr": "Örgü bralet üst",
+      "en": "a knit bralette top"
+    },
+    {
+      "tr": "Kapitone yelek",
+      "en": "a quilted vest"
+    },
+    {
+      "tr": "Asimetrik kruvaze üst",
+      "en": "an asymmetric wrap top"
+    },
+    {
+      "tr": "Şişkin kollu köylü üstü",
+      "en": "a puffed sleeve peasant top"
+    },
+    {
+      "tr": "Kesik boy smokin ceket",
+      "en": "a cropped tuxedo jacket"
+    },
+    {
+      "tr": "Kadife blazer",
+      "en": "a velvet blazer"
+    },
+    {
+      "tr": "Kesikli (cutout) body",
+      "en": "a cutout bodysuit"
+    },
+    {
+      "tr": "Kürk astarlı ceket",
+      "en": "a shearling-lined jacket"
+    },
+    {
+      "tr": "Ekose crop ceket",
+      "en": "a tartan crop jacket"
+    },
+    {
+      "tr": "Balon kollu bluz",
+      "en": "a balloon-sleeve blouse"
+    },
+    {
+      "tr": "Straplez abiye üst",
+      "en": "a strapless evening top"
+    },
+    {
+      "tr": "Örgü polo yaka kazak",
+      "en": "a knit polo-neck sweater"
+    },
+    {
+      "tr": "Şeffaf dantelli korse",
+      "en": "a sheer lace corset top"
+    },
+    {
+      "tr": "Kolej stili triko yelek",
+      "en": "a preppy knit sweater vest"
+    },
+    {
+      "tr": "Kruvaze saten gömlek",
+      "en": "a wrap-front satin shirt"
+    },
+    {
+      "tr": "Balıksırtı desenli bluz",
+      "en": "a herringbone-pattern blouse"
+    },
+    {
+      "tr": "Denim crop gömlek",
+      "en": "a cropped denim shirt"
+    },
+    {
+      "tr": "İşlemeli köylü gömleği",
+      "en": "an embroidered peasant shirt"
+    },
+    {
+      "tr": "Şeffaf tüllü üst",
+      "en": "a sheer tulle top"
+    },
+    {
+      "tr": "Fitilli kaşkorse",
+      "en": "a ribbed camisole"
+    },
+    {
+      "tr": "Balon kol saten bluz",
+      "en": "a puffed-sleeve satin blouse"
+    },
+    {
+      "tr": "Anorak yağmurluk",
+      "en": "a lightweight anorak"
+    },
+    {
+      "tr": "Trençkot",
+      "en": "a classic trench coat"
+    },
+    {
+      "tr": "Kürk yaka ceket",
+      "en": "a fur-collar jacket"
+    },
+    {
+      "tr": "Yün palto",
+      "en": "a wool overcoat"
+    },
+    {
+      "tr": "Kabardone parka",
+      "en": "a padded parka"
+    },
+    {
+      "tr": "Şeffaf balıkçı yaka bluz",
+      "en": "a sheer mock-neck top"
+    },
+    {
+      "tr": "Sırt dekolteli üst",
+      "en": "a backless top"
+    },
+    {
+      "tr": "Askılı elbise üstü tarzı bluz",
+      "en": "a slip-dress style camisole top"
+    },
+    {
+      "tr": "Volanlı kolsuz bluz",
+      "en": "a ruffled sleeveless blouse"
+    },
+    {
+      "tr": "Simli parti bluzu",
+      "en": "a glittery party blouse"
+    },
+    {
+      "tr": "Balkabağı kollu triko",
+      "en": "a bishop-sleeve knit top"
+    },
+    {
+      "tr": "Dantelli straplez bustiyer",
+      "en": "a lace strapless bustier"
+    },
+    {
+      "tr": "Şeffaf desenli tül bluz",
+      "en": "a patterned sheer tulle blouse"
+    },
+    {
+      "tr": "Renk geçişli (ombre) tişört",
+      "en": "an ombre-dyed t-shirt"
+    },
+    {
+      "tr": "Batik desenli bluz",
+      "en": "a tie-dye blouse"
+    },
+    {
+      "tr": "Örgü V yaka hırka",
+      "en": "a V-neck knit cardigan"
+    },
+    {
+      "tr": "Saten kimono ceket",
+      "en": "a satin kimono jacket"
+    },
+    {
+      "tr": "Denim overall üst (tulum üstü)",
+      "en": "a denim overall top"
+    },
+    {
+      "tr": "Askılı kadife top",
+      "en": "a velvet camisole top"
+    },
+    {
+      "tr": "Fitilli boğazlı crop kazak",
+      "en": "a ribbed cropped turtleneck"
+    },
+    {
+      "tr": "İnci düğmeli bluz",
+      "en": "a pearl-buttoned blouse"
+    },
+    {
+      "tr": "Kroşe örgü bikini üstü",
+      "en": "a crochet bikini top"
+    },
+    {
+      "tr": "Mayo üstü (bandeau)",
+      "en": "a bandeau swim top"
+    },
+    {
+      "tr": "Fırfırlı bikini üstü",
+      "en": "a ruffled bikini top"
+    },
+    {
+      "tr": "Klasik smokin yeleği",
+      "en": "a classic tuxedo vest"
+    },
+    {
+      "tr": "Yün örme poncho",
+      "en": "a wool knit poncho"
+    },
+    {
+      "tr": "Kadife şal yaka hırka",
+      "en": "a velvet shawl-collar cardigan"
+    },
+    {
+      "tr": "Uzun kollu file body",
+      "en": "a long-sleeve mesh bodysuit"
+    },
+    {
+      "tr": "Rugan deri crop ceket",
+      "en": "a patent leather crop jacket"
+    },
+    {
+      "tr": "Şeffaf balon kollu gömlek",
+      "en": "a sheer puff-sleeve shirt"
+    },
+    {
+      "tr": "Balıksırtı tüvit blazer",
+      "en": "a herringbone tweed blazer"
+    },
+    {
+      "tr": "Payetli bustiyer",
+      "en": "a sequined bustier top"
+    },
+    {
+      "tr": "Rahat salaş tunik",
+      "en": "a loose-fit tunic top"
+    },
+    {
+      "tr": "Uzun kollu babydoll bluz",
+      "en": "a long-sleeve babydoll blouse"
+    },
+    {
+      "tr": "Çin yakalı (mandarin collar) bluz",
+      "en": "a mandarin-collar blouse"
+    },
+    {
+      "tr": "Askılı örgü top",
+      "en": "a knit cami top"
+    },
+    {
+      "tr": "Zıbın tarzı bebe yaka bluz",
+      "en": "a baby-collar blouse"
+    },
+    {
+      "tr": "Puantiyeli bluz",
+      "en": "a polka-dot blouse"
+    },
+    {
+      "tr": "Şeffaf desenli danteli üst",
+      "en": "a sheer patterned lace top"
+    },
+    {
+      "tr": "Fitilli triko yelek",
+      "en": "a ribbed knit tank vest"
+    },
+    {
+      "tr": "Şeffaf organze balon kol bluz",
+      "en": "an organza puff-sleeve blouse"
+    },
+    {
+      "tr": "Renkli ipli askılı üst",
+      "en": "a striped-strap camisole top"
+    },
+    {
+      "tr": "Bebek yaka babydoll üst",
+      "en": "a Peter Pan collar babydoll top"
+    },
+    {
+      "tr": "Metalik payetli tüp top",
+      "en": "a metallic sequined tube top"
+    },
+    {
+      "tr": "Fransız yaka bluz",
+      "en": "a Bardot-neck blouse"
+    },
+    {
+      "tr": "Kadife askılı elbise üstü",
+      "en": "a velvet slip camisole"
+    },
+    {
+      "tr": "Kroşe örgü hırka",
+      "en": "a crochet knit cardigan"
+    },
+    {
+      "tr": "Şardonlu (chambray) gömlek",
+      "en": "a chambray button-down shirt"
+    },
+    {
+      "tr": "Tığ işi dantel top",
+      "en": "a crochet lace top"
+    },
+    {
+      "tr": "Balon kollu kadife bluz",
+      "en": "a puff-sleeve velvet blouse"
+    },
+    {
+      "tr": "Yakasız blazer",
+      "en": "a collarless blazer"
+    },
+    {
+      "tr": "Şeffaf desenli kimono üst",
+      "en": "a sheer patterned kimono top"
+    },
+    {
+      "tr": "Şeffaf dantelli babydoll üst",
+      "en": "a sheer lace babydoll top"
+    },
+    {
+      "tr": "Askılı payetli mini elbise üstü",
+      "en": "a sequined slip camisole top"
+    },
+    {
+      "tr": "Kadife şeritli spor üst",
+      "en": "a velvet-trim athletic top"
+    },
+    {
+      "tr": "Vintage brokar bluz",
+      "en": "a vintage brocade blouse"
+    },
+    {
+      "tr": "Şeffaf desenli krep bluz",
+      "en": "a sheer crepe blouse"
+    },
+    {
+      "tr": "Örgü halter kazak",
+      "en": "a knit halter sweater"
+    },
+    {
+      "tr": "Askılı ipek gömlek",
+      "en": "a silk cami shirt"
+    },
+    {
+      "tr": "Kaşe yaka örgü bluz",
+      "en": "a cowl-neck knit top"
+    },
+    {
+      "tr": "Şeffaf balıkçı yaka body",
+      "en": "a sheer mock-neck bodysuit"
+    },
+    {
+      "tr": "Kadife straplez korse üst",
+      "en": "a velvet strapless corset top"
+    },
+    {
+      "tr": "Metalik file top",
+      "en": "a metallic mesh top"
+    },
+    {
+      "tr": "Kırışıksız beyaz ofis gömleği",
+      "en": "a crisp white office shirt"
+    },
+    {
+      "tr": "Vücuda oturan yakalı ofis bluzu",
+      "en": "a fitted collared office blouse"
+    },
+    {
+      "tr": "İpek kravat yaka bluz",
+      "en": "a silk necktie blouse"
+    },
+    {
+      "tr": "Kesim ince çizgili (pinstripe) gömlek",
+      "en": "a tailored pinstripe shirt"
+    },
+    {
+      "tr": "Kesik boy ofis blazerı",
+      "en": "a cropped office blazer"
+    },
+    {
+      "tr": "Saten fiyonk yakalı bluz",
+      "en": "a satin bow-neck blouse"
+    },
+    {
+      "tr": "Vatkalı, yapılandırılmış blazer",
+      "en": "a structured shoulder-pad blazer"
+    },
+    {
+      "tr": "Önden düğmeli sekreter tarzı bluz",
+      "en": "a button-front secretary blouse"
+    },
+    {
+      "tr": "Şeffaf kollu ofis bluzu",
+      "en": "a sheer-sleeve office blouse"
+    },
+    {
+      "tr": "Kruvaze kesim yelek",
+      "en": "a tailored double-breasted vest"
+    },
+    {
+      "tr": "Dar kesim klasik gömlek",
+      "en": "a slim-fit dress shirt"
+    },
+    {
+      "tr": "Fırfırlı yakalı ofis bluzu",
+      "en": "a ruffle-collar office blouse"
+    },
+    {
+      "tr": "Derin V yakalı, halter bağlamalı top",
+      "en": "a plunging halter top with a deep V-cut"
+    },
+    {
+      "tr": "Stratejik kesikli, şeffaf dantel body",
+      "en": "a sheer lace bodysuit with strategic cutouts"
+    },
+    {
+      "tr": "İnce bantlı, minimal bikini üstü",
+      "en": "a barely-there string bikini top"
+    },
+    {
+      "tr": "Ense bağlamalı, sırtı açık halter top",
+      "en": "a backless halter top tied at the nape"
+    },
+    {
+      "tr": "Göğüs altını açıkta bırakan crop top",
+      "en": "an underboob-baring crop top"
+    },
+    {
+      "tr": "Tanga sırtlı, şeffaf file body",
+      "en": "a sheer mesh bodysuit with a thong back"
+    },
+    {
+      "tr": "Derin dekolteli, sarma bağlamalı top",
+      "en": "a deep-plunge wrap top"
+    },
+    {
+      "tr": "İddialı dekolteli, bağcıklı korse üst",
+      "en": "a lace-up corset top with a daring neckline"
+    },
+    {
+      "tr": "Yandan kesikli, kesik boy tüp top",
+      "en": "a cropped tube top with side cutouts"
+    },
+    {
+      "tr": "Yüksek kesimli, şeffaf body",
+      "en": "a sheer bodysuit with a high-cut leg line"
+    },
+    {
+      "tr": "Tek askılı, asimetrik top",
+      "en": "a single-strap asymmetric top"
+    },
+    {
+      "tr": "Az düğmeli, açık bırakılmış oversize gömlek",
+      "en": "a barely-buttoned oversized shirt worn open"
+    },
+    {
+      "tr": "İnce askılı, minimal halter top",
+      "en": "a micro halter top with thin tie straps"
+    },
+    {
+      "tr": "Derin dekolteli, şeffaf bralet",
+      "en": "a sheer bralette with a deep-plunge front"
+    },
+    {
+      "tr": "Islak görünümlü, latex tarzı crop top",
+      "en": "a wet-look latex-style crop top"
+    },
+    {
+      "tr": "Kafes (harness) tarzı askılı top",
+      "en": "a strappy cage-style harness top"
+    },
+    {
+      "tr": "Dantel aplikeli, transparan illusion yaka top",
+      "en": "a sheer illusion-neckline top with lace appliqué"
+    },
+    {
+      "tr": "Ucu ucuna, üçgen bikini üst",
+      "en": "a barely-there triangle bikini top"
+    },
+    {
+      "tr": "Yandan bağlamalı, kesik detaylı bandeau top",
+      "en": "a cut-out bandeau top with side ties"
+    },
+    {
+      "tr": "Şeffaf organze korse top",
+      "en": "a sheer organza corset top"
+    },
+    {
+      "tr": "Önden düğümlü crop top",
+      "en": "a knotted crop top tied at the front"
+    },
+    {
+      "tr": "Derin V yakalı, sarmal bodysuit",
+      "en": "a plunging wrap-front bodysuit"
+    },
+    {
+      "tr": "Şeffaf file halter top",
+      "en": "a see-through mesh halter top"
+    },
+    {
+      "tr": "Straplez bandeau tüp top",
+      "en": "a strapless bandeau tube top"
+    },
+    {
+      "tr": "İnce askılı, dantel kenarlı camisole",
+      "en": "a sheer lace-trim camisole with thin straps"
+    },
+    {
+      "tr": "Çapraz askılı bralette top",
+      "en": "a criss-cross strappy bralette top"
+    },
+    {
+      "tr": "Derin yaka, saten slip top",
+      "en": "a low-cut satin slip top"
+    },
+    {
+      "tr": "Zincir görünümlü şeffaf crop top",
+      "en": "a sheer chainmail-style crop top"
+    },
+    {
+      "tr": "Kesik detaylı (peekaboo) bodysuit",
+      "en": "a peekaboo cutout bodysuit"
+    },
+    {
+      "tr": "Bağcıklı, sırtı açık korse top",
+      "en": "a backless lace-up corset top"
+    },
+    {
+      "tr": "Şeffaf file crop top",
+      "en": "a sheer fishnet crop top"
+    },
+    {
+      "tr": "Sırtı açık, derin V yakalı halter bodysuit",
+      "en": "a plunging halter bodysuit with an open back"
+    },
+    {
+      "tr": "Straplez payetli bandeau top",
+      "en": "a strapless sequined bandeau top"
+    },
+    {
+      "tr": "Şeffaf, drape detaylı tek omuz top",
+      "en": "a sheer draped one-shoulder top"
+    },
+    {
+      "tr": "Yüksek kesimli, leotar tarzı bodysuit",
+      "en": "a high-cut leotard-style bodysuit"
+    },
+    {
+      "tr": "Saten fiyonklu, önden bağcıklı bluz",
+      "en": "a satin bow-front blouse"
+    },
+    {
+      "tr": "Kurdele kenarlı, inci düğmeli hırka",
+      "en": "a ribbon-trim cardigan with pearl buttons"
+    },
+    {
+      "tr": "Dantel yakalı babydoll bluz",
+      "en": "a lace-collar babydoll blouse"
+    },
+    {
+      "tr": "Kalp düğmeli triko hırka",
+      "en": "a heart-button knit cardigan"
+    },
+    {
+      "tr": "Fiyonklu saten camisole",
+      "en": "a bow-tie satin camisole"
+    },
+    {
+      "tr": "İnci kenarlı dantel top",
+      "en": "a pearl-trimmed lace top"
+    },
+    {
+      "tr": "Balon kollu, sırtı fiyonklu bluz",
+      "en": "a puff-sleeve bow-back blouse"
+    },
+    {
+      "tr": "Kareli, önden fiyonklu top",
+      "en": "a gingham bow-front top"
+    },
+    {
+      "tr": "Dantel kenarlı, kurdeleli camisole",
+      "en": "a lace-trimmed ribbon cami"
+    },
+    {
+      "tr": "Dalgalı yakalı, fiyonklu bluz",
+      "en": "a scalloped-collar bow blouse"
+    },
+    {
+      "tr": "Şeffaf, önden fiyonklu babydoll top",
+      "en": "a sheer bow-front babydoll top"
+    },
+    {
+      "tr": "Saten kurdele bağcıklı, dantel korse top",
+      "en": "a lace-up corset top with satin ribbon laces"
+    },
+    {
+      "tr": "Fiyonklu, iç çamaşırı tarzı bralette",
+      "en": "a bow-tie lingerie-style bralette"
+    },
+    {
+      "tr": "Kurdele kenarlı, şeffaf file camisole",
+      "en": "a ribbon-trim sheer mesh cami"
+    },
+    {
+      "tr": "Şeffaf katmanlı, saten fiyonklu bra top",
+      "en": "a satin bow bra top with a sheer overlay"
+    },
+    {
+      "tr": "Derin yaka, önden fiyonklu bodysuit",
+      "en": "a plunging bow-front bodysuit"
+    },
+    {
+      "tr": "Kurdele bağcıklı dantel korsaj",
+      "en": "a lace bustier with ribbon lacing"
+    },
+    {
+      "tr": "Fiyonklu, şeffaf dantel babydoll top",
+      "en": "a sheer lace babydoll top with a bow accent"
+    },
+    {
+      "tr": "Fiyonklu file hırka",
+      "en": "a bow-tie mesh cardigan"
+    },
+    {
+      "tr": "Balon kollu, fiyonk yakalı bluz",
+      "en": "a puffed-sleeve bow-collar blouse"
+    },
+    {
+      "tr": "İnci düğmeli crop hırka",
+      "en": "a pearl-button cropped cardigan"
+    },
+    {
+      "tr": "Dantel kenarlı saten slip top",
+      "en": "a lace-trim satin slip top"
+    },
+    {
+      "tr": "Önden fiyonklu triko yelek",
+      "en": "a bow-front knit vest"
+    },
+    {
+      "tr": "Dalgalı etekli dantel bluz",
+      "en": "a scalloped-hem lace blouse"
+    },
+    {
+      "tr": "Kurdele bağlamalı, omuzu açık top",
+      "en": "a ribbon-tie off-shoulder top"
+    },
+    {
+      "tr": "Pastel fiyonk düğümlü camisole",
+      "en": "a pastel bow-knot camisole"
+    },
+    {
+      "tr": "Dantel yakalı, balon kollu top",
+      "en": "a lace-collar puff-sleeve top"
+    },
+    {
+      "tr": "Kareli, fırfırlı bluz",
+      "en": "a gingham ruffle-trim blouse"
+    },
+    {
+      "tr": "Sırtı fiyonklu saten cami",
+      "en": "a bow-back satin cami"
+    },
+    {
+      "tr": "Kalp desenli, fiyonklu bluz",
+      "en": "a heart-print bow blouse"
+    },
+    {
+      "tr": "Şeffaf kurdele-dantel korse top",
+      "en": "a sheer ribbon-lace corset top"
+    },
+    {
+      "tr": "Fiyonk askılı, şeffaf file top",
+      "en": "a bow-strap sheer mesh top"
+    },
+    {
+      "tr": "Şeffaf panelli, bağcıklı fiyonk bralette",
+      "en": "a lace-up bow bralette with sheer panels"
+    },
+    {
+      "tr": "Saten kurdele halter bodysuit",
+      "en": "a satin ribbon halter bodysuit"
+    },
+    {
+      "tr": "Kesik detaylı, önden fiyonklu korse",
+      "en": "a cutout bow-front corset"
+    },
+    {
+      "tr": "Sırtı açık, dantel kenarlı şeffaf fiyonk camisole",
+      "en": "a sheer lace-trim bow camisole with an open back"
+    }
+  ],
+
+  "BOTTOMS": [
+    {
+      "tr": "Straight-fit kot pantolon",
+      "en": "straight-fit jeans"
+    },
+    {
+      "tr": "Yüksek bel tayt (leggings)",
+      "en": "high-waisted leggings"
+    },
+    {
+      "tr": "Pileli midi etek",
+      "en": "a pleated midi skirt"
+    },
+    {
+      "tr": "Mom jean",
+      "en": "mom jeans"
+    },
+    {
+      "tr": "Kumaş pantolon (trousers)",
+      "en": "tailored trousers"
+    },
+    {
+      "tr": "Kalem etek",
+      "en": "a pencil skirt"
+    },
+    {
+      "tr": "Şort",
+      "en": "shorts"
+    },
+    {
+      "tr": "Kot şort",
+      "en": "denim shorts"
+    },
+    {
+      "tr": "Deri pantolon",
+      "en": "leather pants"
+    },
+    {
+      "tr": "Baggy pantolon",
+      "en": "baggy pants"
+    },
+    {
+      "tr": "Eşofman altı",
+      "en": "tracksuit bottoms"
+    },
+    {
+      "tr": "Mini etek",
+      "en": "a mini skirt"
+    },
+    {
+      "tr": "Maxi/uzun etek",
+      "en": "a long maxi skirt"
+    },
+    {
+      "tr": "70'ler esintili çan paça pantolon",
+      "en": "70s-inspired flared trousers"
+    },
+    {
+      "tr": "Yüksek bel kumaş şort",
+      "en": "high-waisted tailored shorts"
+    },
+    {
+      "tr": "Pileli kısa şort etek (culotte)",
+      "en": "a pleated culotte skirt"
+    },
+    {
+      "tr": "Flare kot pantolon",
+      "en": "flare jeans"
+    },
+    {
+      "tr": "Biker şort",
+      "en": "biker shorts"
+    },
+    {
+      "tr": "Wrap etek (sarma etek)",
+      "en": "a wrap skirt"
+    },
+    {
+      "tr": "Palazzo pantolon",
+      "en": "palazzo pants"
+    },
+    {
+      "tr": "Kargo pantolon (cargo)",
+      "en": "cargo pants"
+    },
+    {
+      "tr": "Siyah külotlu çorapla kısa beyaz mini etek",
+      "en": "a short white mini skirt paired with black pantyhose"
+    },
+    {
+      "tr": "Yüksek bel deri mini etek",
+      "en": "a high-waisted leather mini skirt"
+    },
+    {
+      "tr": "Vücuda oturan deri tayt (leggings)",
+      "en": "skin-tight leather leggings"
+    },
+    {
+      "tr": "Fileli tayt ile yüksek bel şort",
+      "en": "fishnet tights paired with high-waisted shorts"
+    },
+    {
+      "tr": "Yırtmaçlı, kemerli deri etek",
+      "en": "a belted leather skirt with a thigh-high slit"
+    },
+    {
+      "tr": "Ekose mini etek",
+      "en": "a pleated tartan plaid mini skirt"
+    },
+    {
+      "tr": "Yırtık siyah dar kot pantolon",
+      "en": "ripped black skinny jeans"
+    },
+    {
+      "tr": "Uzun siyah gotik etek",
+      "en": "a long black gothic maxi skirt"
+    },
+    {
+      "tr": "Kargo tarzı kombat pantolon",
+      "en": "combat-style cargo pants"
+    },
+    {
+      "tr": "Katmanlı tül etek",
+      "en": "a layered tulle skirt"
+    },
+    {
+      "tr": "İnce çizgili, yüksek bel pantolon",
+      "en": "high-waisted pinstripe trousers"
+    },
+    {
+      "tr": "Saten slip etek",
+      "en": "a satin slip skirt"
+    },
+    {
+      "tr": "Kot mini etek",
+      "en": "a denim mini skirt"
+    },
+    {
+      "tr": "Bol paça pantolon",
+      "en": "wide-leg trousers"
+    },
+    {
+      "tr": "Kadife kotlu (corduroy) etek",
+      "en": "a corduroy skirt"
+    },
+    {
+      "tr": "Bootcut kot pantolon",
+      "en": "bootcut jeans"
+    },
+    {
+      "tr": "Pileli tenis etek",
+      "en": "a pleated tennis skirt"
+    },
+    {
+      "tr": "Büzgülü (paperbag) bel şort",
+      "en": "paperbag-waist shorts"
+    },
+    {
+      "tr": "Püsküllü deri etek",
+      "en": "a fringed leather skirt"
+    },
+    {
+      "tr": "Kargo şort",
+      "en": "cargo shorts"
+    },
+    {
+      "tr": "Asimetrik sarma etek",
+      "en": "an asymmetric wrap skirt"
+    },
+    {
+      "tr": "Payetli mini etek",
+      "en": "a sequined mini skirt"
+    },
+    {
+      "tr": "Kapri pantolon",
+      "en": "capri pants"
+    },
+    {
+      "tr": "Kot maxi etek",
+      "en": "a denim maxi skirt"
+    },
+    {
+      "tr": "Jogger eşofman altı",
+      "en": "jogger sweatpants"
+    },
+    {
+      "tr": "Saten midi etek",
+      "en": "a satin midi skirt"
+    },
+    {
+      "tr": "Bisiklet şortu",
+      "en": "cycling shorts"
+    },
+    {
+      "tr": "Kazayağı desenli kalem etek",
+      "en": "a houndstooth pencil skirt"
+    },
+    {
+      "tr": "Yırtık boyfriend kot",
+      "en": "distressed boyfriend jeans"
+    },
+    {
+      "tr": "Kadife etek",
+      "en": "a velvet skirt"
+    },
+    {
+      "tr": "Keten bol paça pantolon",
+      "en": "linen wide-leg pants"
+    },
+    {
+      "tr": "Şifon maxi etek",
+      "en": "a chiffon maxi skirt"
+    },
+    {
+      "tr": "Deri şort",
+      "en": "leather shorts"
+    },
+    {
+      "tr": "Pileli deri etek",
+      "en": "a pleated leather skirt"
+    },
+    {
+      "tr": "Bol paça külot pantolon (culotte)",
+      "en": "wide-leg culottes"
+    },
+    {
+      "tr": "Katmanlı bohem etek",
+      "en": "a tiered boho skirt"
+    },
+    {
+      "tr": "Düz dar kesim kot pantolon",
+      "en": "plain skinny jeans"
+    },
+    {
+      "tr": "Kot kalem etek",
+      "en": "a denim pencil skirt"
+    },
+    {
+      "tr": "Kadife kotlu (corduroy) pantolon",
+      "en": "corduroy trousers"
+    },
+    {
+      "tr": "Saten sarma etek",
+      "en": "a satin wrap skirt"
+    },
+    {
+      "tr": "Yan şeritli jogger pantolon",
+      "en": "side-stripe joggers"
+    },
+    {
+      "tr": "Ekose kalem etek",
+      "en": "a plaid pencil skirt"
+    },
+    {
+      "tr": "Kesik boy bol paça pantolon",
+      "en": "cropped wide-leg trousers"
+    },
+    {
+      "tr": "Tül mini etek",
+      "en": "a tulle mini skirt"
+    },
+    {
+      "tr": "Suni deri tayt",
+      "en": "faux-leather leggings"
+    },
+    {
+      "tr": "Süet mini etek",
+      "en": "a suede mini skirt"
+    },
+    {
+      "tr": "Düz paça pantolon",
+      "en": "straight-leg trousers"
+    },
+    {
+      "tr": "Kot sarma etek",
+      "en": "a denim wrap skirt"
+    },
+    {
+      "tr": "Yüksek bel bikini kesim şort",
+      "en": "high-waisted bikini-cut shorts"
+    },
+    {
+      "tr": "Metalik pileli etek",
+      "en": "a metallic pleated skirt"
+    },
+    {
+      "tr": "Kargo jogger pantolon",
+      "en": "cargo joggers"
+    },
+    {
+      "tr": "Yüksek bel mom kot şort",
+      "en": "high-waisted mom denim shorts"
+    },
+    {
+      "tr": "Kadife çan paça pantolon",
+      "en": "velvet flared trousers"
+    },
+    {
+      "tr": "Örgü midi etek",
+      "en": "a knit midi skirt"
+    },
+    {
+      "tr": "Kroşe örgü mini etek",
+      "en": "a crochet mini skirt"
+    },
+    {
+      "tr": "Denim overall (tulum)",
+      "en": "denim overalls"
+    },
+    {
+      "tr": "Yüksek bel şeffaf tül etek",
+      "en": "a high-waisted sheer tulle skirt"
+    },
+    {
+      "tr": "Deri biker pantolon",
+      "en": "leather biker pants"
+    },
+    {
+      "tr": "Payetli maxi etek",
+      "en": "a sequined maxi skirt"
+    },
+    {
+      "tr": "Fitilli kadife pantolon",
+      "en": "ribbed corduroy pants"
+    },
+    {
+      "tr": "Yüksek bel klasik kumaş pantolon",
+      "en": "high-waisted classic tailored pants"
+    },
+    {
+      "tr": "Balon paça pantolon",
+      "en": "balloon-fit trousers"
+    },
+    {
+      "tr": "Şortlu tenis eteği",
+      "en": "a tennis skirt with built-in shorts"
+    },
+    {
+      "tr": "Kot tulum şort",
+      "en": "denim overall shorts"
+    },
+    {
+      "tr": "Yüksek bel deri şort",
+      "en": "high-waisted leather shorts"
+    },
+    {
+      "tr": "Katmanlı dantel midi etek",
+      "en": "a layered lace midi skirt"
+    },
+    {
+      "tr": "Kroşe örgü şort",
+      "en": "crochet knit shorts"
+    },
+    {
+      "tr": "Balon paça kot pantolon",
+      "en": "balloon-fit jeans"
+    },
+    {
+      "tr": "Streç deri pantolon",
+      "en": "stretch faux-leather pants"
+    },
+    {
+      "tr": "Yırtık mom kot pantolon",
+      "en": "distressed mom jeans"
+    },
+    {
+      "tr": "Yüksek bel şeffaf file şort",
+      "en": "high-waisted sheer mesh shorts"
+    },
+    {
+      "tr": "Kadife bol paça pantolon",
+      "en": "velvet wide-leg pants"
+    },
+    {
+      "tr": "Kot midi etek",
+      "en": "a denim midi skirt"
+    },
+    {
+      "tr": "Straplez elbise altı gibi maxi etek",
+      "en": "a slip-style satin maxi skirt"
+    },
+    {
+      "tr": "Ekose midi etek",
+      "en": "a plaid midi skirt"
+    },
+    {
+      "tr": "Kot bol paça pantolon (wide-leg)",
+      "en": "wide-leg denim jeans"
+    },
+    {
+      "tr": "Kısa şortlu kot etek",
+      "en": "a denim skort"
+    },
+    {
+      "tr": "Yüksek bel palazzo pantolon",
+      "en": "high-waisted palazzo pants"
+    },
+    {
+      "tr": "Kadife mini etek",
+      "en": "a velvet mini skirt"
+    },
+    {
+      "tr": "Şeffaf katmanlı organze etek",
+      "en": "a layered sheer organza skirt"
+    },
+    {
+      "tr": "Yüksek bel motorcu kot pantolon",
+      "en": "high-waisted moto-style jeans"
+    },
+    {
+      "tr": "Kalem midi etek",
+      "en": "a fitted pencil midi skirt"
+    },
+    {
+      "tr": "Örgü şort",
+      "en": "knit shorts"
+    },
+    {
+      "tr": "Fitilli triko etek",
+      "en": "a ribbed knit skirt"
+    },
+    {
+      "tr": "Bol paça keten pantolon (bej)",
+      "en": "wide-leg beige linen trousers"
+    },
+    {
+      "tr": "Metalik mini etek",
+      "en": "a metallic mini skirt"
+    },
+    {
+      "tr": "Kadife jogger pantolon",
+      "en": "velvet jogger pants"
+    },
+    {
+      "tr": "Yüksek bel şeffaf dantel etek",
+      "en": "a high-waisted sheer lace skirt"
+    },
+    {
+      "tr": "Culotte tarzı kot pantolon",
+      "en": "denim culottes"
+    },
+    {
+      "tr": "Kot şort (yırtık kenarlı)",
+      "en": "frayed-hem denim shorts"
+    },
+    {
+      "tr": "Saten pijama tarzı pantolon",
+      "en": "satin pajama-style pants"
+    },
+    {
+      "tr": "Yüksek bel klasik kalem etek",
+      "en": "a high-waisted classic pencil skirt"
+    },
+    {
+      "tr": "Kadife biker şort",
+      "en": "velvet biker shorts"
+    },
+    {
+      "tr": "Şeffaf file maxi etek",
+      "en": "a sheer mesh maxi skirt"
+    },
+    {
+      "tr": "Kot yüksek bel şort (kısa paça)",
+      "en": "high-waisted short-hem denim shorts"
+    },
+    {
+      "tr": "Boru paça (straight) pantolon",
+      "en": "straight tube-leg pants"
+    },
+    {
+      "tr": "Yüksek bel kadife şort",
+      "en": "high-waisted velvet shorts"
+    },
+    {
+      "tr": "Metalik parlak tayt",
+      "en": "metallic shiny leggings"
+    },
+    {
+      "tr": "Puantiyeli midi etek",
+      "en": "a polka-dot midi skirt"
+    },
+    {
+      "tr": "Şeffaf desenli tül midi etek",
+      "en": "a sheer patterned tulle midi skirt"
+    },
+    {
+      "tr": "Kot çan paça pantolon",
+      "en": "flared denim jeans"
+    },
+    {
+      "tr": "Yüksek bel kroşe etek",
+      "en": "a high-waisted crochet skirt"
+    },
+    {
+      "tr": "Fırfırlı mini etek",
+      "en": "a ruffled mini skirt"
+    },
+    {
+      "tr": "Kadife kalem etek",
+      "en": "a velvet pencil skirt"
+    },
+    {
+      "tr": "Balon paça şort",
+      "en": "balloon-fit shorts"
+    },
+    {
+      "tr": "Yüksek bel deri wrap etek",
+      "en": "a high-waisted leather wrap skirt"
+    },
+    {
+      "tr": "Denim çan paça midi etek",
+      "en": "a flared denim midi skirt"
+    },
+    {
+      "tr": "Kot biker pantolon (deri detaylı)",
+      "en": "denim biker pants with leather panels"
+    },
+    {
+      "tr": "Şeffaf uzun tül etek",
+      "en": "a long sheer tulle skirt"
+    },
+    {
+      "tr": "Yüksek bel kısa paçalı kot şort",
+      "en": "high-waisted cutoff denim shorts"
+    },
+    {
+      "tr": "Kadife culotte pantolon",
+      "en": "velvet culottes"
+    },
+    {
+      "tr": "Şardonlu (chambray) etek",
+      "en": "a chambray skirt"
+    },
+    {
+      "tr": "Yün pileli midi etek",
+      "en": "a wool pleated midi skirt"
+    },
+    {
+      "tr": "Batik desenli maxi etek",
+      "en": "a tie-dye maxi skirt"
+    },
+    {
+      "tr": "Yüksek bel spor tayt (koşu)",
+      "en": "high-waisted athletic running leggings"
+    },
+    {
+      "tr": "Şeffaf desenli file tayt",
+      "en": "sheer patterned mesh tights"
+    },
+    {
+      "tr": "Kadife tenis etek",
+      "en": "a velvet tennis skirt"
+    },
+    {
+      "tr": "Kot flare midi etek",
+      "en": "a flared denim midi skirt with slit"
+    },
+    {
+      "tr": "Yüksek bel kareli (gingham) şort",
+      "en": "high-waisted gingham shorts"
+    },
+    {
+      "tr": "Uzun deri wrap etek",
+      "en": "a long leather wrap skirt"
+    },
+    {
+      "tr": "Şeffaf uzun file etek",
+      "en": "a long sheer mesh skirt"
+    },
+    {
+      "tr": "Kot maxi wrap etek",
+      "en": "a denim wrap maxi skirt"
+    },
+    {
+      "tr": "Yüksek bel bol jogger (keten)",
+      "en": "high-waisted linen joggers"
+    },
+    {
+      "tr": "Kroşe örgü maxi etek",
+      "en": "a crochet maxi skirt"
+    },
+    {
+      "tr": "Balon paça kadife pantolon",
+      "en": "balloon-fit velvet pants"
+    },
+    {
+      "tr": "Kısa paçalı kadife şort",
+      "en": "short-hem velvet shorts"
+    },
+    {
+      "tr": "Yüksek bel çizgili pantolon",
+      "en": "high-waisted striped trousers"
+    },
+    {
+      "tr": "Şeffaf desenli organze midi etek",
+      "en": "a sheer patterned organza midi skirt"
+    },
+    {
+      "tr": "Kot kısa etek (frayed hem)",
+      "en": "a frayed-hem denim mini skirt"
+    },
+    {
+      "tr": "Vücuda oturan kısa kalem etek",
+      "en": "a fitted short pencil skirt"
+    },
+    {
+      "tr": "Kesim A-kesim mini etek",
+      "en": "a tailored A-line mini skirt"
+    },
+    {
+      "tr": "Pileli kısa ofis eteği",
+      "en": "a pleated short office skirt"
+    },
+    {
+      "tr": "Yüksek bel tüvit mini etek",
+      "en": "a high-waisted tweed mini skirt"
+    },
+    {
+      "tr": "Sarma stil iş mini eteği",
+      "en": "a wrap-style business mini skirt"
+    },
+    {
+      "tr": "Ön yırtmaçlı kısa kalem etek",
+      "en": "a slit-front short pencil skirt"
+    },
+    {
+      "tr": "Ön yırtmaçlı yapılandırılmış mini etek",
+      "en": "a structured mini skirt with a front slit"
+    },
+    {
+      "tr": "Saten görünümlü ofis mini eteği",
+      "en": "a satin-finish office mini skirt"
+    },
+    {
+      "tr": "Balıksırtı desenli iş mini eteği",
+      "en": "a herringbone business mini skirt"
+    },
+    {
+      "tr": "Önden düğmeli kısa etek",
+      "en": "a button-front short skirt"
+    },
+    {
+      "tr": "Mikro mini etek",
+      "en": "a micro mini skirt"
+    },
+    {
+      "tr": "Aşırı yüksek kesimli tayt",
+      "en": "extra high-cut leg leggings"
+    },
+    {
+      "tr": "İnce bantlı, minimal bikini altı",
+      "en": "a barely-there string bikini bottom"
+    },
+    {
+      "tr": "Tanga kesimli body altı, şeffaf taytla",
+      "en": "a high-cut thong-style bodysuit bottom paired with sheer tights"
+    },
+    {
+      "tr": "Aşırı düşük belli mini etek",
+      "en": "a super low-rise mini skirt"
+    },
+    {
+      "tr": "Islak görünümlü, latex tarzı mini etek",
+      "en": "a wet-look latex-style mini skirt"
+    },
+    {
+      "tr": "Yüksek bel, cesur kesim bikini altı",
+      "en": "a cheeky-cut high-waisted bikini bottom"
+    },
+    {
+      "tr": "Kalçaya kadar yırtmaçlı, şeffaf sarma etek",
+      "en": "a sheer wrap skirt with a daring side slit up to the hip"
+    },
+    {
+      "tr": "Aşırı kısa kesilmiş kot şort",
+      "en": "extra short cutoff denim shorts"
+    },
+    {
+      "tr": "İnce bantlı, mikro etek-şort (skort)",
+      "en": "a barely-there micro skort"
+    },
+    {
+      "tr": "Yüksek kesim, şeffaf file mini etek",
+      "en": "a high-cut sheer mesh mini skirt"
+    },
+    {
+      "tr": "Ucu ucuna, tanga bikini alt",
+      "en": "a barely-there thong bikini bottom"
+    },
+    {
+      "tr": "Askılı, kesik detaylı mini etek",
+      "en": "a strappy cutout mini skirt"
+    },
+    {
+      "tr": "Düşük belli, deri mini etek",
+      "en": "a low-rise leather mini skirt"
+    },
+    {
+      "tr": "Bodysuit üzerine giyilen dantel mini etek",
+      "en": "a sheer lace mini skirt worn over a bodysuit"
+    },
+    {
+      "tr": "Cesur kesim, yüksek bacaklı bisiklet şort",
+      "en": "a cheeky high-cut bike short"
+    },
+    {
+      "tr": "Islak görünümlü, latex tarzı tayt",
+      "en": "wet-look latex-style leggings"
+    },
+    {
+      "tr": "Çapraz askılı bikini alt",
+      "en": "a criss-cross strappy bikini bottom"
+    },
+    {
+      "tr": "Yandan bağlamalı, ipli mini etek",
+      "en": "a side-tie string mini skirt"
+    },
+    {
+      "tr": "Şeffaf tayt ile eşleştirilmiş kısa şort",
+      "en": "high-cut sheer tights paired with hot pants"
+    },
+    {
+      "tr": "Mikro kesim, kesik kot şort",
+      "en": "a micro denim cutoff short"
+    },
+    {
+      "tr": "Yandan kesikli, şeffaf file tayt",
+      "en": "sheer mesh leggings with cutout sides"
+    },
+    {
+      "tr": "Düşük belli, şeffaf sarmal mini etek",
+      "en": "a low-rise sheer wrap mini skirt"
+    },
+    {
+      "tr": "Kafes (harness) tarzı şort",
+      "en": "strappy harness-style shorts"
+    },
+    {
+      "tr": "Yüksek kesim, saten tap şort",
+      "en": "high-cut satin tap shorts"
+    },
+    {
+      "tr": "Dantel kenarlı, tanga tarzı bodysuit alt",
+      "en": "a sheer lace-trim thong-style bodysuit bottom"
+    },
+    {
+      "tr": "Ucu ucuna, örgü (crochet) bikini alt",
+      "en": "a barely-there crochet bikini bottom"
+    },
+    {
+      "tr": "Düşük belli, mikro şort",
+      "en": "low-rise micro shorts"
+    },
+    {
+      "tr": "Yüksek yırtmaçlı, şifon sarmal etek",
+      "en": "a sheer chiffon wrap skirt with a high slit"
+    },
+    {
+      "tr": "Yandan kesikli, metalik mini etek",
+      "en": "a metallic mini skirt with side cutouts"
+    },
+    {
+      "tr": "Saten fiyonklu belli, pliseli mini etek",
+      "en": "a pleated mini skirt with a satin bow waist"
+    },
+    {
+      "tr": "Dantel kenarlı tül mini etek",
+      "en": "a lace-trim tulle mini skirt"
+    },
+    {
+      "tr": "Kareli pliseli mini etek",
+      "en": "a gingham pleated mini skirt"
+    },
+    {
+      "tr": "Kurdele bağcıklı, bale esintili etek",
+      "en": "a ribbon-laced ballet-inspired skirt"
+    },
+    {
+      "tr": "Fiyonk detaylı pliseli tenis etek",
+      "en": "a bow-detail pleated tennis skirt"
+    },
+    {
+      "tr": "İnci düğmeli pliseli etek",
+      "en": "a pearl-buttoned pleated skirt"
+    },
+    {
+      "tr": "Dantel etekli pastel mini etek",
+      "en": "a lace-hem pastel mini skirt"
+    },
+    {
+      "tr": "Fiyonklu belli, mikro pliseli etek",
+      "en": "a micro pleated skirt with a bow-tie waist"
+    },
+    {
+      "tr": "Jartiyer detaylı, dantel kenarlı şeffaf etek",
+      "en": "a sheer lace-trim garter skirt"
+    },
+    {
+      "tr": "Yandan bağcıklı, kurdele detaylı mini etek",
+      "en": "a ribbon-laced mini skirt with side ties"
+    },
+    {
+      "tr": "Sırtı fiyonklu tül mini etek",
+      "en": "a bow-back tulle mini skirt"
+    },
+    {
+      "tr": "Kurdele bağcıklı, dantelli şort",
+      "en": "ribbon-laced lace-trim shorts"
+    },
+    {
+      "tr": "Fiyonklu belli, pastel tül etek",
+      "en": "a bow-waist pastel tulle skirt"
+    },
+    {
+      "tr": "Dantel etekli pileli tenis etek",
+      "en": "a lace-hem pleated tennis skirt"
+    },
+    {
+      "tr": "Kareli, arkası fiyonklu mini etek",
+      "en": "a gingham bow-back mini skirt"
+    },
+    {
+      "tr": "Kurdele kenarlı, sarma bale eteği",
+      "en": "a ribbon-trim ballet wrap skirt"
+    },
+    {
+      "tr": "İnci kenarlı tül mini etek",
+      "en": "a pearl-trim tulle mini skirt"
+    },
+    {
+      "tr": "Önden fiyonklu, saten pileli etek",
+      "en": "a satin bow-front pleated skirt"
+    },
+    {
+      "tr": "Dantel kenarlı, kareli etek-şort",
+      "en": "a lace-trim gingham skort"
+    },
+    {
+      "tr": "Fiyonk detaylı, pastel A-kesim etek",
+      "en": "a bow-detail pastel A-line skirt"
+    },
+    {
+      "tr": "Dantel kenarlı, şeffaf fiyonklu mini etek",
+      "en": "a sheer bow-tie mini skirt with lace trim"
+    },
+    {
+      "tr": "Kurdele bağcıklı, yüksek yırtmaçlı saten etek",
+      "en": "a ribbon-laced high-slit satin skirt"
+    },
+    {
+      "tr": "Sırtı fiyonklu, şeffaf tül mini etek",
+      "en": "a bow-back sheer tulle mini skirt"
+    },
+    {
+      "tr": "Bağcıklı fiyonklu, jartiyerli etek-şort",
+      "en": "a lace-up bow garter skort"
+    }
+  ],
+
+  "TOPS_MALE": [
+    {"tr":"Basic tişört", "en":"a basic t-shirt"},
+    {"tr":"Oversize bir hoodie", "en":"an oversized hoodie"},
+    {"tr":"Düğmeli gömlek", "en":"a button-up shirt"},
+    {"tr":"Polo yaka tişört", "en":"a polo shirt"},
+    {"tr":"Triko kazak", "en":"a knit sweater"},
+    {"tr":"Blazer ceket", "en":"a tailored blazer"},
+    {"tr":"Deri ceket", "en":"a leather jacket"},
+    {"tr":"Kot ceket (denim)", "en":"a denim jacket"},
+    {"tr":"Bomber ceket", "en":"a bomber jacket"},
+    {"tr":"Boğazlı kazak (turtleneck)", "en":"a turtleneck sweater"}
+  ],
+
+  "BOTTOMS_MALE": [
+    {"tr":"Straight-fit kot pantolon", "en":"straight-fit jeans"},
+    {"tr":"Chino pantolon", "en":"chino pants"},
+    {"tr":"Kumaş pantolon (trousers)", "en":"tailored trousers"},
+    {"tr":"Şort", "en":"shorts"},
+    {"tr":"Kargo pantolon (cargo)", "en":"cargo pants"},
+    {"tr":"Eşofman altı (jogger)", "en":"jogger sweatpants"},
+    {"tr":"Kot şort", "en":"denim shorts"},
+    {"tr":"Baggy pantolon", "en":"baggy pants"}
+  ],
+
+  "JOBS": [
+    {"tr":"Dijital Pazarlama Uzmanı", "en":"Digital Marketing Specialist"},
+    {"tr":"Yazılım Geliştirici", "en":"Software Developer"},
+    {"tr":"Sosyal Medya İçerik Üreticisi", "en":"Social Media Content Creator"},
+    {"tr":"Barista", "en":"Barista"},
+    {"tr":"Kişisel Antrenör", "en":"Personal Trainer"},
+    {"tr":"Grafik Tasarımcı", "en":"Graphic Designer"},
+    {"tr":"Fotoğrafçı", "en":"Photographer"},
+    {"tr":"Podcast Sunucusu", "en":"Podcast Host"},
+    {"tr":"Ürün Yöneticisi", "en":"Product Manager"},
+    {"tr":"Yoga Eğitmeni", "en":"Yoga Instructor"},
+    {"tr":"Moda Bloggerı", "en":"Fashion Blogger"},
+    {"tr":"Veri Analisti", "en":"Data Analyst"},
+    {"tr":"Mimar", "en":"Architect"},
+    {"tr":"Diş Hekimi", "en":"Dentist"},
+    {"tr":"Hemşire", "en":"Nurse"},
+    {"tr":"Öğretmen", "en":"Teacher"},
+    {"tr":"Avukat", "en":"Lawyer"},
+    {"tr":"Girişimci", "en":"Entrepreneur"},
+    {"tr":"Şef (Aşçı)", "en":"Chef"},
+    {"tr":"İç Mimar", "en":"Interior Designer"},
+    {"tr":"Veteriner", "en":"Veterinarian"},
+    {"tr":"Pilot", "en":"Pilot"},
+    {"tr":"Gazeteci", "en":"Journalist"}
+  ],
+
+  "PERSONALITY": [
+    {"tr":"Meraklı", "en":"Curious"},
+    {"tr":"Alaycı", "en":"Sarcastic"},
+    {"tr":"Sessiz gözlemci", "en":"Quiet observer"},
+    {"tr":"Romantik", "en":"Romantic"},
+    {"tr":"İnatçı", "en":"Stubborn"},
+    {"tr":"Sıcakkanlı", "en":"Warm-hearted"},
+    {"tr":"Mesafeli", "en":"Reserved"},
+    {"tr":"Analitik", "en":"Analytical"},
+    {"tr":"Hayalperest", "en":"Dreamer"},
+    {"tr":"Kararlı", "en":"Determined"},
+    {"tr":"Şüpheci", "en":"Skeptical"},
+    {"tr":"Cömert", "en":"Generous"},
+    {"tr":"Empatik", "en":"Empathetic"},
+    {"tr":"Enerjik", "en":"Energetic"},
+    {"tr":"Disiplinli", "en":"Disciplined"},
+    {"tr":"Duygusal", "en":"Emotional"},
+    {"tr":"Girişken", "en":"Outgoing"},
+    {"tr":"Alçakgönüllü", "en":"Humble"},
+    {"tr":"Rekabetçi", "en":"Competitive"},
+    {"tr":"Sadık", "en":"Loyal"}
+  ],
+
+  "BIO_TEMPLATES": [
+    {"tr":"{name}, hafta sonlarını yeni kahve dükkanları keşfetmeye ve fotoğraf çekmeye adar.",
+     "en":"{name} spends weekends discovering new coffee shops and taking photos."},
+    {"tr":"{name}, şehrin gürültüsünden kaçıp podcast dinleyerek uzun yürüyüşler yapmayı sever.",
+     "en":"{name} loves escaping the city noise for long walks while listening to podcasts."},
+    {"tr":"{name}, sosyal medyada paylaştığı içeriklerle küçük ama sadık bir takipçi kitlesine ilham veriyor.",
+     "en":"{name} inspires a small but loyal following with the content she shares on social media."},
+    {"tr":"{name} için en büyük tutku, günlük hayatın küçük anlarını ölümsüzleştirmek.",
+     "en":"{name}'s greatest passion is capturing the small moments of everyday life."},
+    {"tr":"{name}, çevresindekilerin fark etmediği ayrıntıları yakalamasıyla tanınır.",
+     "en":"{name} is known for noticing details that others around her miss."},
+    {"tr":"{name}, işinde titizliğiyle bilinir; ama arkadaşları onu daha çok kahkahasıyla hatırlar.",
+     "en":"{name} is known for her meticulous work, but her friends remember her most for her laughter."},
+    {"tr":"{name}, yeni şehirler keşfetmeyi ve oradaki yerel lezzetleri denemeyi bir yaşam biçimi haline getirdi.",
+     "en":"{name} has made exploring new cities and trying local flavors a way of life."},
+    {"tr":"{name}, boş vakitlerinde eski kitapçıları gezip nadir bulunan romanlar topluyor.",
+     "en":"{name} spends her free time browsing old bookstores and collecting rare novels."},
+    {"tr":"{name}, sabahları erken kalkıp koşuya çıkmadan güne başlayamayan biri.",
+     "en":"{name} can't start her day without waking up early for a morning run."},
+    {"tr":"{name}, arkadaş çevresinde her zaman planı yapan, herkesi bir araya getiren kişi olarak bilinir.",
+     "en":"{name} is known among friends as the one who always makes plans and brings everyone together."}
+  ],
+
+  "POSES": [
+    {"tr":"Kahve dükkanında pencere kenarında oturan", "en":"sitting by the window in a coffee shop"},
+    {"tr":"Şehir sokağında yürürken yakalanmış", "en":"caught mid-walk on a city street"},
+    {"tr":"Gülümseyerek doğrudan kameraya bakan", "en":"smiling and looking directly into the camera"},
+    {"tr":"Gün batımında sahilde duran", "en":"standing on the beach at sunset"},
+    {"tr":"Kanepede rahatça oturan", "en":"lounging comfortably on a sofa"},
+    {"tr":"Omzunun üzerinden geriye, kameraya bakan", "en":"looking back over her shoulder at the camera"},
+    {"tr":"Dalgın bir şekilde uzaklara bakan", "en":"looking away thoughtfully into the distance"},
+    {"tr":"Duvara yaslanmış, rahat ve havalı", "en":"leaning against a wall in a relaxed, cool posture"},
+    {"tr":"Rüzgarda saçları savrulan", "en":"standing with hair blowing gently in the wind"},
+    {"tr":"Elleri cebinde özgüvenli duruş", "en":"confident posture with hands in pockets"},
+    {"tr":"Kitap/dergi okurken çekilmiş doğal an", "en":"candid moment while reading a book or magazine"},
+    {"tr":"Merdivenlerde otururken poz veren", "en":"sitting casually on a staircase"},
+    {"tr":"Kahkaha atarken doğal bir an yakalanmış", "en":"caught laughing candidly, natural expression"},
+    {"tr":"Pencere kenarında dışarıyı izleyen", "en":"gazing out of a window in quiet thought"},
+    {"tr":"Elinde kahve fincanıyla yürüyen", "en":"walking casually while holding a cup of coffee"},
+    {"tr":"Ayna karşısında kendine bakan (mirror selfie tarzı)", "en":"looking at herself in a mirror, mirror-selfie style"},
+    {"tr":"Bir arabaya yaslanmış şık duruş", "en":"leaning against a car in a stylish pose"},
+    {"tr":"Çömelmiş, rahat ve gündelik bir poz", "en":"crouching down in a relaxed, casual pose"},
+    {"tr":"Kollarını kavuşturmuş kendinden emin duruş", "en":"standing with arms crossed, self-assured posture"},
+    {"tr":"Zıplarken/hareket halinde dinamik an", "en":"dynamic mid-motion moment, caught while jumping or walking briskly"},
+    {"tr":"Saçını eliyle geriye atan", "en":"running her hand through her hair, sweeping it back"},
+    {"tr":"Yere uzanmış, rahat bir şekilde poz veren", "en":"lying down relaxed, casually posing"},
+    {"tr":"Bir kapı çerçevesinde durup dışarı bakan", "en":"standing in a doorway, looking out"},
+    {"tr":"Güneş gözlüğünü indirip kameraya bakan", "en":"peering over sunglasses directly at the camera"}
+  ],
+
+  "LIGHTS": [
+    {"tr":"Yumuşak doğal gün ışığı", "en":"soft natural daylight"},
+    {"tr":"Altın saat (golden hour) ışığı", "en":"warm golden-hour light"},
+    {"tr":"Stüdyo ring light aydınlatması", "en":"studio ring-light lighting"},
+    {"tr":"Pencereden süzülen sabah ışığı", "en":"soft morning light filtering through a window"},
+    {"tr":"Şehrin neon ışıkları", "en":"neon city lights"},
+    {"tr":"Sinematik tepe ışığı ve sis", "en":"cinematic overhead lighting with subtle atmosphere"},
+    {"tr":"Dramatik gölgeli (Chiaroscuro) aydınlatma", "en":"dramatic chiaroscuro lighting with deep shadows"},
+    {"tr":"Siberpunk tarzı neon yansımalar", "en":"cyberpunk-style colorful neon reflections"},
+    {"tr":"Kapalı hava, bulutlu ve yumuşak ışık", "en":"overcast sky, soft and diffused overcast lighting"},
+    {"tr":"Mum ışığı veya loş sıcak lamba ışığı", "en":"warm candlelight or dim incandescent lamp glow"}
+  ],
+
+  "LOCATIONS": [
+    {"tr":"Modern bir kahve dükkanı", "en":"a modern coffee shop"},
+    {"tr":"Şehir merkezinde kalabalık bir cadde", "en":"a busy downtown street"},
+    {"tr":"Minimalist bir apartman dairesi", "en":"a minimalist apartment interior"},
+    {"tr":"Sahil kenarında bir yürüyüş yolu", "en":"a seaside promenade"},
+    {"tr":"Çatı katı bir bar", "en":"a rooftop bar"},
+    {"tr":"Bir spor salonu", "en":"a gym"},
+    {"tr":"Bir üniversite kampüsü", "en":"a university campus"},
+    {"tr":"Terk edilmiş sanayi tesisi (Endüstriyel)", "en":"an abandoned industrial warehouse"},
+    {"tr":"Görkemli ve eski bir kütüphane", "en":"a grand vintage library"},
+    {"tr":"Japon esintili botanik bahçe", "en":"a lush Japanese-inspired botanical garden"},
+    {"tr":"Yağmurlu ve loş bir ara sokak", "en":"a rainy, dimly lit alleyway"},
+    {"tr":"Fütüristik bir metro istasyonu", "en":"a futuristic subway station"},
+    {"tr":"Ormanın derinliklerinde", "en":"deep inside a moody, lush forest"},
+    {"tr":"Şık bir restoranın içi", "en":"an upscale restaurant interior"},
+    {"tr":"Kır çiçekleriyle dolu bir tarla", "en":"a wildflower field in the countryside"},
+    {"tr":"Modern bir ofis / çalışma alanı", "en":"a modern office or co-working space"},
+    {"tr":"Uzun cam masalı, şık bir kurumsal toplantı salonu", "en":"a sleek corporate boardroom with a long glass table"},
+    {"tr":"Tavandan tabana şehir manzaralı bir köşe ofis", "en":"a corner office with floor-to-ceiling city views"},
+    {"tr":"Sıra sıra masaların olduğu hareketli, açık plan bir ofis", "en":"a busy open-plan office with rows of desks"},
+    {"tr":"Maun bir masa ve kitaplıklarla döşeli bir yönetici ofisi", "en":"an executive office with a mahogany desk and bookshelves"},
+    {"tr":"Kahve makinesi olan aydınlık bir ofis dinlenme odası", "en":"a bright office break room with a coffee machine"},
+    {"tr":"Cam duvarlı bir toplantı odası", "en":"a glass-walled meeting room"},
+    {"tr":"Mermer zeminli kurumsal bir bina lobisi", "en":"a corporate building lobby with marble floors"},
+    {"tr":"Hukuk kitaplarıyla dolu bir avukatlık bürosu", "en":"a law firm office lined with legal books"},
+    {"tr":"Puf koltuklar ve beyaz tahtalarla minimalist bir teknoloji girişimi ofisi", "en":"a minimalist tech startup office with bean bags and whiteboards"},
+    {"tr":"Şehir silüetine bakan bir ofis çatı terası", "en":"an office rooftop terrace overlooking the skyline"},
+    {"tr":"Yüzme havuzu kenarı", "en":"the edge of a swimming pool"},
+    {"tr":"Kar yağışlı bir şehir sokağı", "en":"a snow-covered city street"},
+    {"tr":"Sanat galerisi / müze içi", "en":"an art gallery or museum interior"},
+    {"tr":"Vintage bir tren istasyonu", "en":"a vintage train station platform"},
+    {"tr":"Balkon manzaralı bir apartman", "en":"an apartment balcony with a city view"},
+    {"tr":"Canlı bir gece kulübü / bar", "en":"a lively nightclub or bar interior"},
+    {"tr":"Bağ bahçesi / şaraplık", "en":"a vineyard or winery"},
+    {"tr":"Sıcak, ahşap bir dağ evi (kabin)", "en":"a cozy wooden mountain cabin interior"},
+    {"tr":"Renkli bir çiçek pazarı", "en":"a colorful outdoor flower market"},
+    {"tr":"Eski taş sokaklarıyla Avrupa şehri", "en":"a European old-town street with cobblestones"},
+    {"tr":"Çöl manzarası", "en":"a vast desert landscape"},
+    {"tr":"Yat / tekne güvertesi", "en":"the deck of a yacht"}
+  ],
+
+  "CAMERAS": [
+    {"tr":"Profesyonel portre fotoğrafı", "en":"A professional portrait photograph"},
+    {"tr":"Instagram tarzı estetik fotoğraf", "en":"An aesthetic high-end lifestyle photograph"},
+    {"tr":"35mm film fotoğrafı", "en":"A 35mm analog film photograph"},
+    {"tr":"Stüdyo moda çekimi", "en":"A high-fashion studio editorial photograph"},
+    {"tr":"85mm lens ile çekilmiş sinematik kare (Bokeh)", "en":"A cinematic shot on 85mm lens with shallow depth of field"},
+    {"tr":"Belgesel tarzı çiğ ve gerçekçi fotoğraf", "en":"A raw and realistic documentary-style photograph"},
+    {"tr":"Polaroid vintage fotoğraf", "en":"A vintage Polaroid photograph"},
+    {"tr":"Orta format (Medium format) kamera çekimi", "en":"A highly detailed medium format camera shot"},
+    {"tr":"Sinema filmi karesi (Cinematic still)", "en":"A cinematic movie still frame"},
+    {"tr":"Doğal, filtresiz bir fotoğraf", "en":"A natural, unfiltered photograph with realistic, imperfect skin texture"},
+    {"tr":"Sıradan bir akıllı telefon fotoğrafı", "en":"An ordinary smartphone snapshot, casual point-and-shoot quality"},
+    {"tr":"Amatör, çok kaliteli olmayan bir çekim", "en":"An amateur, low-quality snapshot with slight blur and mediocre lighting"},
+    {"tr":"Flaşlı, ham bir gece fotoğrafı", "en":"A raw flash photograph taken at night, slightly overexposed"},
+    {"tr":"Eski bir sosyal medya fotoğrafı (düşük çözünürlük)", "en":"An old-style low-resolution social media photo, slightly grainy and compressed"},
+    {"tr":"Candid, hazırlıksız yakalanmış an", "en":"A candid, unposed snapshot, caught off guard, natural and imperfect"}
+  ],
+
+  "MOODS": [
+    {"tr":"Sıcak ve samimi", "en":"warm and candid atmosphere"},
+    {"tr":"Enerjik ve canlı", "en":"energetic, lively atmosphere"},
+    {"tr":"Sakin ve huzurlu", "en":"calm and serene atmosphere"},
+    {"tr":"Kendinden emin ve şık", "en":"confident, chic atmosphere"},
+    {"tr":"Eğlenceli ve rahat", "en":"playful, relaxed atmosphere"},
+    {"tr":"Melankolik ve sinematik", "en":"melancholic and cinematic atmosphere"},
+    {"tr":"Gizemli ve karanlık", "en":"mysterious and dark atmosphere"},
+    {"tr":"Rüya gibi (Ethereal)", "en":"dreamy and ethereal atmosphere"},
+    {"tr":"Sert, keskin ve gerçekçi", "en":"gritty and highly realistic atmosphere"},
+    {"tr":"Nostaljik ve romantik", "en":"nostalgic and romantic atmosphere"}
+  ],
+
+  "SHOTS": [
+    {"tr":"Yakın portre (Close-up)", "en":"close-up portrait"},
+    {"tr":"Belden yukarı çekim (Medium shot)", "en":"medium shot from the waist up"},
+    {"tr":"Tam boy çekim (Full-body)", "en":"full-body shot"},
+    {"tr":"Aşırı yakın detay çekimi (Gözler/Yüz)", "en":"extreme close-up macro shot focusing on facial details"},
+    {"tr":"Kuşbakışı (Overhead) çekim", "en":"overhead shot"},
+    {"tr":"Aşağıdan yukarı dramatik çekim (Low-angle)", "en":"low-angle dramatic shot"},
+    {"tr":"Omuz üstü (Over-the-shoulder) çekim", "en":"over-the-shoulder shot"},
+    {"tr":"Geniş açılı mekan odaklı çekim (Wide-angle)", "en":"wide-angle environmental shot establishing the scene"}
+  ],
+
+  "UGC_SCENES": [
+    {
+      "tr": "Araba içinde, sert ve doğrudan güneş ışığıyla",
+      "en": "inside a car, harsh direct sunlight casting strong shadows across her face"
+    },
+    {
+      "tr": "Çakıl bir sahilde, pastel pembe-mor bir gün batımı gökyüzü altında",
+      "en": "on a pebble beach at sunset, under a pastel pink-and-purple sky reflecting on the calm water"
+    },
+    {
+      "tr": "Çakıl bir sahilde, parlak mavi gökyüzü ve pırıltılı denizle",
+      "en": "on a pebble beach under a bright blue sky, with the sparkling sea behind her"
+    },
+    {
+      "tr": "Kalabalık, turistik bir sokak kafesinde, arka planda insanlar ve masalarla",
+      "en": "at a crowded, touristy street-side café, with blurred passersby and outdoor tables in the background"
+    },
+    {
+      "tr": "Güneşli bir kafe terasında, yeşil bitkiler ve modern bir bina cephesiyle",
+      "en": "on a sunny café patio surrounded by lush green plants and a modern building facade"
+    },
+    {
+      "tr": "Sade, düz renkli bir iç mekan duvarının önünde, yumuşak doğal ışıkla",
+      "en": "in front of a plain, softly lit indoor wall with gentle natural light"
+    },
+    {
+      "tr": "Yatak odasında, bir masa, monitör ve asma bitkiyle, loş iç mekan aydınlatmasıyla",
+      "en": "in a bedroom with a desk, monitor, and a hanging plant in the background, moody indoor lighting"
+    },
+    {
+      "tr": "Parlayan neon tabelaların olduğu bir gece kulübünde, sıcak ortam ışıklarıyla",
+      "en": "inside a nightclub with glowing neon signage and warm ambient venue lighting"
+    },
+    {
+      "tr": "Bulutlu bir günde, bir dere kenarındaki sakin bir orman patikasında",
+      "en": "on a quiet forest trail beside a stream, under soft overcast daylight"
+    },
+    {
+      "tr": "Akşam vakti şık bir restoran terasında, ışıklı ağaçlar ve aydınlanmış binalarla",
+      "en": "on an upscale restaurant terrace at dusk, with string-lit trees and glowing building windows in the background"
+    },
+    {
+      "tr": "Palmiye ağaçlarıyla çevrili bir tatil beldesi kafe terasında, altın saat ışığıyla",
+      "en": "on a resort café terrace lined with palm trees, bathed in warm golden-hour light"
+    },
+    {
+      "tr": "Güneş ışığıyla aydınlanan ahşap bir terasta, saksı bitkileriyle çevrili",
+      "en": "on a sunlit wooden deck surrounded by potted plants, warm low-angle sunlight"
+    },
+    {
+      "tr": "Karanlık, alternatif tarzda dekore edilmiş bir yatak odasında, loş flaş ışığıyla",
+      "en": "in a dark, alternative-styled bedroom with moody flash lighting"
+    },
+    {
+      "tr": "Güneşli bir sokak köşesinde, dokulu bir tuğla duvarın önünde",
+      "en": "on a sunny street corner in front of a textured brick wall"
+    },
+    {
+      "tr": "Parlak, minimalist bir spor salonunda, arka planda bulanık antrenman ekipmanlarıyla",
+      "en": "inside a bright, minimalist gym, mirror selfie with workout equipment blurred in the background"
+    },
+    {
+      "tr": "Bir banyo aynasının önünde, yumuşak makyaj masası ışığıyla ve tezgahta görünen cilt bakım ürünleriyle",
+      "en": "in front of a bathroom mirror, soft vanity lighting and skincare products visible on the counter"
+    },
+    {
+      "tr": "Bir havalimanı terminalinde, büyük pencereler ve arka planda hafifçe görünen uçaklarla",
+      "en": "inside an airport terminal, large windows and airplanes faintly visible in the background"
+    },
+    {
+      "tr": "Sıcak bir mutfakta, ılık sarkıt aydınlatmasıyla ve arkada bulanık tezgah detaylarıyla",
+      "en": "in a cozy kitchen, warm pendant lighting and blurred countertop details behind her"
+    },
+    {
+      "tr": "Bir giyinme odasında, yumuşak tavan ışığıyla ve düzenli sergilenen kıyafet/aksesuarlarla",
+      "en": "inside a walk-in closet, soft overhead lighting with clothes and accessories neatly displayed"
+    },
+    {
+      "tr": "Bir otel havuzunun kenarında, parlak öğle güneşiyle ve arkada parıldayan turkuaz suyla",
+      "en": "at the edge of a hotel pool, bright midday sun and turquoise water sparkling behind her"
+    },
+    {
+      "tr": "Karlı bir kayak merkezi balkonunda, keskin gün ışığıyla ve arka planda karlı dağ zirveleriyle",
+      "en": "on a snowy ski resort balcony, crisp daylight and snow-capped mountains in the background"
+    },
+    {
+      "tr": "Sessiz bir üniversite kütüphanesinde, sıcak lamba ışığıyla ve arkasında kitap raflarıyla",
+      "en": "inside a quiet university library, warm lamp light and rows of bookshelves behind her"
+    },
+    {
+      "tr": "Loş bir otoparkta, sert floresan ışıkla ve arka planda beton sütunlarla",
+      "en": "inside a dimly lit parking garage, harsh fluorescent lighting and concrete pillars in the background"
+    },
+    {
+      "tr": "Altın saatte bir çatı terasında, arka planda yumuşakça parıldayan şehir silüetiyle",
+      "en": "on a rooftop terrace at golden hour, city skyline glowing softly in the background"
+    },
+    {
+      "tr": "Modern bir otel odasında, yumuşak lamba ışığıyla ve arkada düzgünce yapılmış bir yatakla",
+      "en": "inside a modern hotel room, soft lamp lighting with a neatly made bed in the background"
+    },
+    {
+      "tr": "Açık hava bir müzik festivalinde, renkli sahne ışıklarıyla ve arka planda bulanık bir kalabalıkla",
+      "en": "at an outdoor music festival, colorful stage lights and a blurred crowd in the background"
+    },
+    {
+      "tr": "Parlak bir market koridorunda, floresan ışıkla ve arkasında ürün raflarıyla",
+      "en": "inside a bright grocery store aisle, fluorescent lighting and shelves of products behind her"
+    },
+    {
+      "tr": "Bir oto yıkamada, yumuşak mavi ortam ışığıyla ve camdan görünen köpükle",
+      "en": "inside a car wash, soft blue ambient light and foam visible through the window"
+    },
+    {
+      "tr": "Sevimli bir çamaşırhanede, sıcak ışıkla ve arka planda sıra sıra çamaşır makineleriyle",
+      "en": "inside a cozy laundromat, warm lighting with rows of washing machines in the background"
+    },
+    {
+      "tr": "Bir tırnak salonunda, yumuşak pembe ortam ışığıyla ve masada görünen manikür aletleriyle",
+      "en": "inside a nail salon, soft pink ambient lighting and manicure tools visible on the table"
+    },
+    {
+      "tr": "Bir food truck'ın penceresinde, sıcak ışık dizileriyle ve arkada hafifçe görünen bir menü panosuyla",
+      "en": "at a food truck window, warm string lights and a menu board faintly visible behind her"
+    },
+    {
+      "tr": "Açık hava bir çiftçi pazarında, yumuşak doğal ışıkla ve arka planda renkli ürün tezgahlarıyla",
+      "en": "at an outdoor farmers market, soft natural daylight and colorful produce stalls in the background"
+    },
+    {
+      "tr": "Bir metro vagonunda, soğuk floresan ışıkla ve arka planda bulanık hareketle",
+      "en": "inside a subway car, cool fluorescent lighting and blurred motion in the background"
+    },
+    {
+      "tr": "Bitkilerle dolu sessiz bir balkonda, yumuşak akşam ışığıyla ve sıcacık parıldayan ışık dizileriyle",
+      "en": "on a quiet balcony filled with plants, soft evening light and string lights glowing warmly"
+    },
+    {
+      "tr": "Bir kuaför salonunda, büyük aynalar ve yumuşak stüdyo ışığıyla",
+      "en": "inside a hair salon, large mirrors and soft studio-style lighting"
+    },
+    {
+      "tr": "Sakin bir spa lobisinde, mumların ve ahşap dekorun yumuşak sıcak ışığıyla",
+      "en": "in a tranquil spa lobby, warm soft light from candles and wooden decor"
+    },
+    {
+      "tr": "Bir yatın güvertesinde, açık denizin üzerinde parlayan öğle güneşiyle",
+      "en": "on the deck of a yacht, bright midday sun glinting off the open sea"
+    },
+    {
+      "tr": "Çiçek açmış bir botanik bahçede, dallar arasından süzülen yumuşak gün ışığıyla",
+      "en": "in a blooming botanical garden, soft dappled sunlight filtering through the branches"
+    },
+    {
+      "tr": "Modern bir sanat galerisinde, spot ışıkları ve arka planda bulanık tablolarla",
+      "en": "inside a modern art gallery, gallery spotlighting with blurred paintings in the background"
+    },
+    {
+      "tr": "Tozlu, sıcak ışıklı bir kitapçıda, dolu raflar arasında dar bir koridorda",
+      "en": "in a dusty, warmly lit bookstore, standing in a narrow aisle between packed shelves"
+    },
+    {
+      "tr": "Şehir manzaralı bir çatı kafesinde, gün batımının turuncu ışığıyla",
+      "en": "at a rooftop café with a city view, bathed in the orange glow of sunset"
+    },
+    {
+      "tr": "Pastel renkli bir dondurma dükkanının önünde, parlak öğleden sonra ışığıyla",
+      "en": "in front of a pastel-colored ice cream shop, bright afternoon daylight"
+    },
+    {
+      "tr": "Retro bir bowling salonunda, renkli neon ışıklar ve arka planda pistlerle",
+      "en": "inside a retro bowling alley, colorful neon lighting with lanes visible in the background"
+    },
+    {
+      "tr": "Karanlık bir video oyunu salonunda, makinelerin parlak ekran ışıklarıyla",
+      "en": "inside a dark arcade, the bright glow of game machine screens lighting her face"
+    },
+    {
+      "tr": "Şık bir kokteyl barında, loş, sıcak ışık ve arkada parıldayan şişelerle",
+      "en": "at a stylish cocktail bar, dim warm lighting with glowing bottles on shelves behind her"
+    },
+    {
+      "tr": "Bir spor salonu soyunma odasında, sade dolaplar ve sert tavan ışığıyla",
+      "en": "inside a gym locker room, plain lockers and harsh overhead lighting"
+    },
+    {
+      "tr": "Sonbaharda kampüs meydanında, dökülen yapraklar ve yumuşak öğleden sonra ışığıyla",
+      "en": "on a university campus quad in autumn, fallen leaves scattered around, soft afternoon light"
+    },
+    {
+      "tr": "Bir tren istasyonu platformunda, büyük çelik kirişler ve doğal tavan ışığıyla",
+      "en": "on a train station platform, large steel beams overhead and natural skylight illumination"
+    },
+    {
+      "tr": "Yağmurlu bir otobüs durağında, camdan sızan ılık iç mekan ışığıyla",
+      "en": "at a rainy bus stop, warm interior light spilling through the glass shelter"
+    },
+    {
+      "tr": "Aynalı bir asansörün içinde, soğuk, keskin tavan ışığıyla",
+      "en": "inside a mirrored elevator, cold and sharp overhead lighting"
+    },
+    {
+      "tr": "Modern bir ortak çalışma alanında, geniş pencerelerden gelen yumuşak gün ışığıyla",
+      "en": "inside a modern coworking space, soft daylight streaming through large windows"
+    },
+    {
+      "tr": "Taze ekmek kokan bir fırında, sıcak sarkıt ışıkları ve arkada raflardaki pastalarla",
+      "en": "inside a warm bakery, pendant lighting glowing softly with pastries visible on shelves behind her"
+    },
+    {
+      "tr": "Rengarenk bir çiçekçi dükkanında, buketler arasında yumuşak doğal ışıkla",
+      "en": "inside a colorful flower shop, soft natural light filtering between bouquets"
+    },
+    {
+      "tr": "Bir bağ bahçesinde, asma sıraları arasında altın saat ışığıyla",
+      "en": "in a vineyard, walking between rows of vines under warm golden-hour light"
+    },
+    {
+      "tr": "Sakin bir göl iskelesinde, suya yansıyan pastel bir gün batımıyla",
+      "en": "on a quiet lake dock, a pastel sunset reflecting softly on the still water"
+    },
+    {
+      "tr": "Gece ışıklarıyla parıldayan bir şehir caddesinde, ıslak asfaltta yansıyan neon renklerle",
+      "en": "on a city street glowing with night lights, neon colors reflecting off the wet asphalt"
+    },
+    {
+      "tr": "Asma bir köprü üzerinde, alacakaranlıkta yumuşak mavi ışıkla",
+      "en": "on a suspension bridge at dusk, soft blue twilight lighting"
+    },
+    {
+      "tr": "Renkli bir lunapark meydanında, dönme dolabın parıldayan ışıkları arka planda",
+      "en": "in a colorful amusement park square, the ferris wheel's glowing lights in the background"
+    },
+    {
+      "tr": "Bir akvaryumun mavi ışıklı tünelinde, arkada süzülen balıklarla",
+      "en": "inside a blue-lit aquarium tunnel, fish gliding softly in the background"
+    },
+    {
+      "tr": "Nemli, yeşil bir seranın içinde, yapraklardan süzülen yumuşak doğal ışıkla",
+      "en": "inside a humid, green greenhouse, soft natural light filtering through the leaves"
+    },
+    {
+      "tr": "Açık havada bir tenis kortunda, keskin öğle güneşi ve arka planda dikili filelerle",
+      "en": "on an outdoor tennis court, sharp midday sun with the net visible in the background"
+    },
+    {
+      "tr": "Sakin bir yoga stüdyosunda, minderler ve yumuşak sabah ışığıyla",
+      "en": "inside a calm yoga studio, mats laid out and soft morning light streaming in"
+    },
+    {
+      "tr": "Buhar dolu bir spa jakuzisi kenarında, sıcak, buğulu bir ışıkla",
+      "en": "beside a steamy spa jacuzzi, warm and hazy diffused lighting"
+    },
+    {
+      "tr": "Bir oturma odasında kanepenin üzerinde, akşamüstü lamba ışığıyla ve arkada perdelerle",
+      "en": "on a living room couch, warm late-afternoon lamp light with curtains visible behind her"
+    },
+    {
+      "tr": "Şehir manzaralı bir balkonda, gece yıldızlarının altında loş ışıkla",
+      "en": "on a balcony overlooking the city, dim lighting under a night sky full of stars"
+    },
+    {
+      "tr": "Manzaralı bir çatı barında, alacakaranlıkta sıcak ışık dizileriyle",
+      "en": "at a rooftop bar with a view, warm string lights glowing at dusk"
+    },
+    {
+      "tr": "Rustik bir şarap barında, loş mum ışığı ve arkada şarap raflarıyla",
+      "en": "in a rustic wine bar, dim candlelight with wine racks visible behind her"
+    },
+    {
+      "tr": "Renkli ışıklı bir karaoke odasında, parlayan mikrofon ve ekran ışıklarıyla",
+      "en": "inside a colorfully lit karaoke room, glowing microphone and screen lights"
+    },
+    {
+      "tr": "Boş bir sinema salonunda, perdeden yansıyan mavi ışıkla",
+      "en": "in an empty movie theater, blue light reflecting from the screen"
+    },
+    {
+      "tr": "Boya lekeli bir sanat atölyesinde, tuvaller arasında yumuşak stüdyo ışığıyla",
+      "en": "in a paint-splattered art studio, soft studio light among canvases"
+    },
+    {
+      "tr": "Bir seramik atölyesinde, çamurlu tezgah ve sıcak doğal ışıkla",
+      "en": "inside a pottery studio, a clay-covered worktable and warm natural light"
+    },
+    {
+      "tr": "Tozlu bir plak dükkanında, kayıtların arasında loş, nostaljik ışıkla",
+      "en": "in a dusty record store, dim nostalgic lighting among rows of vinyl records"
+    },
+    {
+      "tr": "Renkli bir vintage kıyafet mağazasında, askılar arasında yumuşak ışıkla",
+      "en": "inside a colorful vintage clothing shop, soft lighting among racks of clothes"
+    },
+    {
+      "tr": "Çiçek açmış kiraz ağaçlarının altında bir parkta, yumuşak pembe ışıkla",
+      "en": "under blooming cherry blossom trees in a park, soft pink-tinted light"
+    },
+    {
+      "tr": "Bir buz pisti kenarında, parlak beyaz spot ışıkları ve arka planda buzul yansımalarla",
+      "en": "beside an ice skating rink, bright white spotlights with icy reflections in the background"
+    },
+    {
+      "tr": "Ahşap bir saunanın içinde, sıcak, loş, kehribar rengi ışıkla",
+      "en": "inside a wooden sauna, warm dim amber-toned lighting"
+    },
+    {
+      "tr": "Bir sahne arkası soyunma odasında, ampullü aynalar ve parlak ışıkla",
+      "en": "in a backstage dressing room, bulb-lit mirrors and bright lighting"
+    },
+    {
+      "tr": "Motosikletlerin durduğu bir garajda, sert endüstriyel ışıkla",
+      "en": "inside a garage lined with motorcycles, harsh industrial lighting"
+    },
+    {
+      "tr": "Bir marina iskelesinde, teknelerin arasında parlak öğleden sonra ışığıyla",
+      "en": "on a marina dock, bright afternoon light among moored boats"
+    },
+    {
+      "tr": "Dağlık bir kamp alanında çadırın önünde, alevlerin sıcak ışığıyla",
+      "en": "in front of a tent at a mountain campsite, warm glow from a nearby campfire"
+    },
+    {
+      "tr": "Sarp bir dağ yürüyüş patikasında, sabahın erken, temiz ışığıyla",
+      "en": "on a steep mountain hiking trail, crisp early-morning light"
+    },
+    {
+      "tr": "Bir şelalenin önünde, nemli havada süzülen yumuşak difüz ışıkla",
+      "en": "in front of a waterfall, soft diffused light filtering through the misty air"
+    },
+    {
+      "tr": "Uçsuz bucaksız bir çöl yolunda, kızgın öğle güneşi ve titreşen sıcaklık dalgalarıyla",
+      "en": "on an endless desert road, harsh midday sun and shimmering heat haze"
+    },
+    {
+      "tr": "Üstü açık bir spor arabanın içinde, saçların savrulduğu güneşli bir yolda",
+      "en": "inside a convertible sports car, hair blowing in the wind on a sunny road"
+    },
+    {
+      "tr": "Bitkilerle dolu bir çatı bahçesinde, öğleden sonranın yumuşak ışığıyla",
+      "en": "in a lush rooftop garden, soft afternoon light filtering through the greenery"
+    },
+    {
+      "tr": "Kitap dolu bir ev ofisinde, masa lambasının sıcak, odaklı ışığıyla",
+      "en": "in a book-lined home office, the warm focused glow of a desk lamp"
+    },
+    {
+      "tr": "Zarif bir piyano odasında, pencerelerden süzülen yumuşak öğleden sonra ışığıyla",
+      "en": "inside an elegant piano room, soft afternoon light streaming through the windows"
+    },
+    {
+      "tr": "Bir dans stüdyosunda, geniş aynalar ve parlak floresan ışıkla",
+      "en": "in a dance studio, large mirrors and bright fluorescent lighting"
+    },
+    {
+      "tr": "Yıldızlarla dolu bir planetaryum kubbesinin altında, loş, mavimsi ışıkla",
+      "en": "beneath the star-filled dome of a planetarium, dim bluish ambient light"
+    },
+    {
+      "tr": "Yüksek bir gözlemevi terasında, gece yıldızları ve teleskoplar arasında",
+      "en": "on an observatory rooftop terrace, surrounded by telescopes under a starry night sky"
+    },
+    {
+      "tr": "Rengarenk fenerlerle aydınlatılmış bir gece pazarında, sıcak, canlı ışıkla",
+      "en": "at a night market lit with colorful lanterns, warm vibrant lighting"
+    },
+    {
+      "tr": "Bir karnaval meydanında, dönen ışıklar ve arka planda bulanık kalabalıkla",
+      "en": "in a carnival square, spinning lights with a blurred crowd in the background"
+    },
+    {
+      "tr": "Ahşap bir iskelenin ucunda, denizin üzerinde parıldayan öğleden sonra ışığıyla",
+      "en": "at the end of a wooden pier, afternoon light sparkling across the sea"
+    },
+    {
+      "tr": "Beyaz bir deniz fenerinin dibinde, sert rüzgar ve berrak gökyüzüyle",
+      "en": "at the base of a white lighthouse, strong sea wind and a clear open sky"
+    },
+    {
+      "tr": "Parlak kırmızı bir vintage arabanın yanında, nostaljik, sıcak öğleden sonra ışığıyla",
+      "en": "beside a bright red vintage car, nostalgic warm afternoon light"
+    },
+    {
+      "tr": "Boş bir metro platformunda gece yarısı, soğuk floresan ışık ve yankılanan sessizlikle",
+      "en": "on an empty subway platform at midnight, cold fluorescent light and an echoing stillness"
+    },
+    {
+      "tr": "Bir taksinin arka koltuğunda, sokak lambalarının hızla geçen ışıklarıyla",
+      "en": "in the backseat of a taxi, streetlights streaking past in a blur"
+    },
+    {
+      "tr": "Mermer zeminli bir otel lobisinde, avizeden süzülen sıcak ışıkla",
+      "en": "in a marble-floored hotel lobby, warm light cascading down from a chandelier"
+    },
+    {
+      "tr": "Bornoz ile bir spa dinlenme salonunda, mumların ve buhurun yumuşak ışığıyla",
+      "en": "lounging in a robe in a spa relaxation room, soft light from candles and incense"
+    },
+    {
+      "tr": "Şehir silüetine bakan bir çatı spor salonunda, gün batımının turuncu ışığıyla",
+      "en": "at a rooftop gym overlooking the skyline, the orange glow of sunset"
+    },
+    {
+      "tr": "Şık bir kurumsal toplantı odasında, tavandan tabana camlardan süzülen doğal ışıkla ve hafifçe görünen bir cam masayla",
+      "en": "inside a sleek corporate meeting room, bright natural light through floor-to-ceiling windows and a glass table faintly visible"
+    },
+    {
+      "tr": "Modern, açık düzenli bir ofis masasında, yumuşak gün ışığıyla ve arka planda bulanık bilgisayar ekranlarıyla",
+      "en": "at a modern open-plan office desk, soft daylight and rows of computer monitors blurred in the background"
+    },
+    {
+      "tr": "Kurumsal bir ofis dinlenme odasında, sıcak ışıkla ve yakınlarda görünen bir kahve makinesiyle",
+      "en": "in a corporate office break room, warm lighting and a coffee machine visible nearby"
+    },
+    {
+      "tr": "Kurumsal bir ofis binasının asansöründe, serin tavan ışığıyla ve yumuşakça yansıyan aynalı duvarlarla",
+      "en": "inside an elevator in a corporate office building, cool overhead lighting and mirrored walls reflecting softly"
+    },
+    {
+      "tr": "Bir ofis çatı terasında, altın saat ışığıyla ve arka planda parıldayan şehir silüetiyle",
+      "en": "on an office rooftop terrace, golden-hour light with the city skyline glowing in the background"
+    },
+    {
+      "tr": "Kurumsal bir bina lobisinde, uzun cam pencerelerden süzülen parlak doğal ışıkla ve hafifçe görünen bir resepsiyon masasıyla",
+      "en": "in a corporate building lobby, bright natural light streaming through tall glass windows and a reception desk faintly visible"
+    },
+    {
+      "tr": "Bir ortak çalışma alanı masasında, büyük pencerelerden süzülen yumuşak gün ışığıyla, yakınlarda bulanık dizüstü bilgisayarlar ve bitkilerle",
+      "en": "at a co-working space desk, soft daylight filtering through large windows with blurred laptops and plants nearby"
+    },
+    {
+      "tr": "Cam duvarlı bir konferans salonunda, keskin gün ışığıyla ve arkasında hafifçe görünen bir beyaz tahtayla",
+      "en": "in a glass-walled conference room, crisp daylight and a whiteboard faintly visible behind her"
+    }
+  ],
+
+  "ART_STYLES": [
+    {"tr":"Fotogerçekçi / Sinematik", "en":"photorealistic, highly detailed, highly realistic"},
+    {"tr":"Anime / 2D İllüstrasyon", "en":"anime style, 2D illustration, Studio Ghibli aesthetic, flat colors"},
+    {"tr":"3D Animasyon / Pixar Tarzı", "en":"3D render, Pixar style, Unreal Engine 5, octane render, smooth shading"},
+    {"tr":"Dijital Boyama / Konsept Çizim", "en":"digital painting, concept art, expressive brush strokes, artistic"},
+    {"tr":"Çizgi Roman / Grafik Roman", "en":"comic book art, graphic novel style, heavy ink lines, cel shaded"},
+    {"tr":"Suluboya (Watercolor)", "en":"watercolor painting, soft washes of color, delicate paper texture"},
+    {"tr":"Piksel Sanatı (Pixel Art)", "en":"detailed pixel art, retro video game aesthetic"},
+    {"tr":"Siyah-Beyaz Film Noir", "en":"black and white film noir photography, high contrast"}
+  ]
+}
